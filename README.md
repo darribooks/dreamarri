@@ -6,4 +6,5 @@ Investigación acústica del motor de Dreamarri.
 
 | Fecha | Estudio | Qué contiene |
 | --- | --- | --- |
+| 2026-12-18 | [Mapa de frentes abiertos de G2](estudios/2026-12-18-mapa-frentes-g2/) | Objetivo del motor, nivel de cálculo actual, lectura de los PDF (FDN entrenables), prioridades 1–6 y los tres objetivos: emisión, impedancia compleja y síntesis desde cero |
 | 2026-12-18 | [Ensayo 33 · spaudiopy, centro acústico y movimiento](estudios/2026-12-18-ensayo33-spaudiopy/) | Directividad del Genelec 8020c (BRAS) con spaudiopy, centro acústico, modelo de dos fuentes en el cruce y movimiento con retardo fraccionario frente a fundido de IR |
