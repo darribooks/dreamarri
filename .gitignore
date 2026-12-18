@@ -1,0 +1,9 @@
+# Entornos de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datos de terceros que se descargan con los scripts (no se versionan)
+estudios/*/datos/*.csv
+estudios/*/datos/*.zip

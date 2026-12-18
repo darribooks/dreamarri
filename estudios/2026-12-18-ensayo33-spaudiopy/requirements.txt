@@ -1,0 +1,4 @@
+numpy
+scipy
+# La versión de PyPI (0.2.0) no funciona con SciPy 1.18: se usa la de GitHub.
+spaudiopy @ git+https://github.com/chris-hld/spaudiopy.git@a75c282
