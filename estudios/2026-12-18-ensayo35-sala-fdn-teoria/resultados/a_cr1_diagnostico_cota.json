@@ -1,0 +1,212 @@
+{
+ "nota": "Diagnóstico: cota del suelo (m) desplazada respecto de los metadatos; solo LS2. Ninguna cota hace que los modelos expliquen la ventana del suelo.",
+ "cotas": {
+  "+0.04": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.21,
+    "suma": 0.1,
+    "nmse": -30.52
+   },
+   "omni": {
+    "fase": 71.03,
+    "suma": 3.47,
+    "nmse": 3.8
+   },
+   "motor_niveles": {
+    "fase": 71.03,
+    "suma": 3.16,
+    "nmse": 3.28
+   },
+   "meridianos_complejo": {
+    "fase": 106.58,
+    "suma": 2.3,
+    "nmse": 5.76
+   }
+  },
+  "+0.08": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 1.97,
+    "suma": 0.08,
+    "nmse": -30.69
+   },
+   "omni": {
+    "fase": 118.81,
+    "suma": 6.07,
+    "nmse": 9.26
+   },
+   "motor_niveles": {
+    "fase": 118.81,
+    "suma": 5.68,
+    "nmse": 8.6
+   },
+   "meridianos_complejo": {
+    "fase": 101.7,
+    "suma": 4.86,
+    "nmse": 8.04
+   }
+  },
+  "-0.04": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.59,
+    "suma": 0.28,
+    "nmse": -30.76
+   },
+   "omni": {
+    "fase": 100.14,
+    "suma": 4.58,
+    "nmse": 3.49
+   },
+   "motor_niveles": {
+    "fase": 100.14,
+    "suma": 4.14,
+    "nmse": 2.82
+   },
+   "meridianos_complejo": {
+    "fase": 66.21,
+    "suma": 3.22,
+    "nmse": -0.04
+   }
+  },
+  "-0.08": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.61,
+    "suma": 0.31,
+    "nmse": -30.77
+   },
+   "omni": {
+    "fase": 108.8,
+    "suma": 6.6,
+    "nmse": 4.37
+   },
+   "motor_niveles": {
+    "fase": 108.8,
+    "suma": 6.24,
+    "nmse": 4.0
+   },
+   "meridianos_complejo": {
+    "fase": 105.6,
+    "suma": 5.63,
+    "nmse": 3.16
+   }
+  },
+  "-0.12": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.63,
+    "suma": 0.17,
+    "nmse": -30.69
+   },
+   "omni": {
+    "fase": 92.84,
+    "suma": 4.69,
+    "nmse": 3.5
+   },
+   "motor_niveles": {
+    "fase": 92.84,
+    "suma": 4.4,
+    "nmse": 3.1
+   },
+   "meridianos_complejo": {
+    "fase": 110.93,
+    "suma": 4.36,
+    "nmse": 4.13
+   }
+  },
+  "-0.16": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.72,
+    "suma": 0.18,
+    "nmse": -30.13
+   },
+   "omni": {
+    "fase": 91.84,
+    "suma": 4.79,
+    "nmse": 3.68
+   },
+   "motor_niveles": {
+    "fase": 91.84,
+    "suma": 4.52,
+    "nmse": 3.16
+   },
+   "meridianos_complejo": {
+    "fase": 84.19,
+    "suma": 4.01,
+    "nmse": 3.24
+   }
+  },
+  "-0.20": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.67,
+    "suma": 0.17,
+    "nmse": -28.85
+   },
+   "omni": {
+    "fase": 82.83,
+    "suma": 3.95,
+    "nmse": 4.1
+   },
+   "motor_niveles": {
+    "fase": 82.83,
+    "suma": 3.63,
+    "nmse": 3.67
+   },
+   "meridianos_complejo": {
+    "fase": 91.52,
+    "suma": 3.4,
+    "nmse": 3.74
+   }
+  },
+  "-0.24": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.46,
+    "suma": 0.2,
+    "nmse": -28.5
+   },
+   "omni": {
+    "fase": 114.22,
+    "suma": 6.35,
+    "nmse": 5.81
+   },
+   "motor_niveles": {
+    "fase": 114.22,
+    "suma": 5.91,
+    "nmse": 5.32
+   },
+   "meridianos_complejo": {
+    "fase": 86.4,
+    "suma": 4.98,
+    "nmse": 4.26
+   }
+  },
+  "+0.00": {
+   "n": 8,
+   "repeticion_medida": {
+    "fase": 2.57,
+    "suma": 0.15,
+    "nmse": -30.59
+   },
+   "omni": {
+    "fase": 52.18,
+    "suma": 2.64,
+    "nmse": 0.72
+   },
+   "motor_niveles": {
+    "fase": 52.18,
+    "suma": 2.35,
+    "nmse": -0.11
+   },
+   "meridianos_complejo": {
+    "fase": 62.24,
+    "suma": 2.57,
+    "nmse": 0.45
+   }
+  }
+ }
+}
