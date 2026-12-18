@@ -1,0 +1,26 @@
+{
+ "cada_frecuencia": {
+  "nmse_db": -17.58,
+  "nivel": 0.78,
+  "fase": 7.2,
+  "puntos": 223
+ },
+ "tercios": {
+  "nmse_db": -12.89,
+  "nivel": 1.46,
+  "fase": 14.1,
+  "puntos": 15
+ },
+ "sextos": {
+  "nmse_db": -15.14,
+  "nivel": 1.15,
+  "fase": 10.2,
+  "puntos": 29
+ },
+ "doceavos": {
+  "nmse_db": -16.58,
+  "nivel": 0.95,
+  "fase": 8.6,
+  "puntos": 57
+ }
+}

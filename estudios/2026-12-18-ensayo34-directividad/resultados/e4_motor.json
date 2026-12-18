@@ -1,0 +1,56 @@
+{
+ "tercios_N6": {
+  "frecuencias": 19,
+  "armonicos": 49,
+  "error_relativo_max": 4.4e-8,
+  "microsegundos_por_trayectoria": 4.4,
+  "kb_por_altavoz": 7.4,
+  "ms_para_200_trayectorias": 0.87,
+  "ms_para_2000_trayectorias": 8.7
+ },
+ "tercios_N10": {
+  "frecuencias": 19,
+  "armonicos": 121,
+  "error_relativo_max": 3.13e-8,
+  "microsegundos_por_trayectoria": 9.6,
+  "kb_por_altavoz": 18.1,
+  "ms_para_200_trayectorias": 1.92,
+  "ms_para_2000_trayectorias": 19.2
+ },
+ "tercios_N14": {
+  "frecuencias": 19,
+  "armonicos": 225,
+  "error_relativo_max": 3.43e-8,
+  "microsegundos_por_trayectoria": 16.3,
+  "kb_por_altavoz": 33.5,
+  "ms_para_200_trayectorias": 3.26,
+  "ms_para_2000_trayectorias": 32.6
+ },
+ "doceavos_N10": {
+  "frecuencias": 75,
+  "armonicos": 121,
+  "error_relativo_max": 3.29e-8,
+  "microsegundos_por_trayectoria": 31.8,
+  "kb_por_altavoz": 71.5,
+  "ms_para_200_trayectorias": 6.36,
+  "ms_para_2000_trayectorias": 63.6
+ },
+ "doceavos_N14": {
+  "frecuencias": 75,
+  "armonicos": 225,
+  "error_relativo_max": 3.41e-8,
+  "microsegundos_por_trayectoria": 57.3,
+  "kb_por_altavoz": 132.4,
+  "ms_para_200_trayectorias": 11.47,
+  "ms_para_2000_trayectorias": 114.7
+ },
+ "bins_N10": {
+  "frecuencias": 734,
+  "armonicos": 121,
+  "error_relativo_max": 3.86e-8,
+  "microsegundos_por_trayectoria": 302.6,
+  "kb_por_altavoz": 699.6,
+  "ms_para_200_trayectorias": 60.51,
+  "ms_para_2000_trayectorias": 605.1
+ }
+}

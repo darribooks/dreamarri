@@ -1,0 +1,251 @@
+{
+ "estudio_estereo_a_oido": {
+  "omni": {
+   "200-5000": {
+    "nmse_db": 0.57,
+    "nivel": 5.07,
+    "valles_reales": 392,
+    "valles_acertados": 357,
+    "valles_falsos": 151
+   },
+   "5000-16000": {
+    "nmse_db": 1.27,
+    "nivel": 5.41,
+    "valles_reales": 954,
+    "valles_acertados": 952,
+    "valles_falsos": 31
+   }
+  },
+  "motor_niveles": {
+   "200-5000": {
+    "nmse_db": -5.51,
+    "nivel": 3.22,
+    "valles_reales": 392,
+    "valles_acertados": 335,
+    "valles_falsos": 70
+   },
+   "5000-16000": {
+    "nmse_db": -5.37,
+    "nivel": 3.22,
+    "valles_reales": 954,
+    "valles_acertados": 943,
+    "valles_falsos": 3
+   }
+  },
+  "meridianos_complejo": {
+   "200-5000": {
+    "nmse_db": -13.45,
+    "nivel": 1.33,
+    "valles_reales": 392,
+    "valles_acertados": 367,
+    "valles_falsos": 31
+   },
+   "5000-16000": {
+    "nmse_db": -8.9,
+    "nivel": 1.95,
+    "valles_reales": 954,
+    "valles_acertados": 947,
+    "valles_falsos": 2
+   }
+  },
+  "sh10": {
+   "200-5000": {
+    "nmse_db": -16.64,
+    "nivel": 0.74,
+    "valles_reales": 392,
+    "valles_acertados": 377,
+    "valles_falsos": 13
+   },
+   "5000-16000": {
+    "nmse_db": -6.1,
+    "nivel": 3.14,
+    "valles_reales": 954,
+    "valles_acertados": 946,
+    "valles_falsos": 4
+   }
+  },
+  "sh10_hibrido": {
+   "200-5000": {
+    "nmse_db": -14.77,
+    "nivel": 0.85,
+    "valles_reales": 392,
+    "valles_acertados": 374,
+    "valles_falsos": 13
+   },
+   "5000-16000": {
+    "nmse_db": 2.91,
+    "nivel": 3.31,
+    "valles_reales": 954,
+    "valles_acertados": 943,
+    "valles_falsos": 6
+   }
+  },
+  "energia_fuera_de_meridianos": 0.206
+ },
+ "altavoces_altos_inclinados": {
+  "omni": {
+   "200-5000": {
+    "nmse_db": 2.65,
+    "nivel": 6.01,
+    "valles_reales": 191,
+    "valles_acertados": 165,
+    "valles_falsos": 89
+   },
+   "5000-16000": {
+    "nmse_db": 3.45,
+    "nivel": 6.25,
+    "valles_reales": 501,
+    "valles_acertados": 501,
+    "valles_falsos": 10
+   }
+  },
+  "motor_niveles": {
+   "200-5000": {
+    "nmse_db": -4.09,
+    "nivel": 3.64,
+    "valles_reales": 191,
+    "valles_acertados": 166,
+    "valles_falsos": 45
+   },
+   "5000-16000": {
+    "nmse_db": -2.16,
+    "nivel": 4.18,
+    "valles_reales": 501,
+    "valles_acertados": 501,
+    "valles_falsos": 7
+   }
+  },
+  "meridianos_complejo": {
+   "200-5000": {
+    "nmse_db": -16.37,
+    "nivel": 1.07,
+    "valles_reales": 191,
+    "valles_acertados": 181,
+    "valles_falsos": 19
+   },
+   "5000-16000": {
+    "nmse_db": -8.02,
+    "nivel": 2.49,
+    "valles_reales": 501,
+    "valles_acertados": 499,
+    "valles_falsos": 1
+   }
+  },
+  "sh10": {
+   "200-5000": {
+    "nmse_db": -17.02,
+    "nivel": 0.83,
+    "valles_reales": 191,
+    "valles_acertados": 182,
+    "valles_falsos": 1
+   },
+   "5000-16000": {
+    "nmse_db": -5.19,
+    "nivel": 3.84,
+    "valles_reales": 501,
+    "valles_acertados": 499,
+    "valles_falsos": 3
+   }
+  },
+  "sh10_hibrido": {
+   "200-5000": {
+    "nmse_db": -16.24,
+    "nivel": 0.92,
+    "valles_reales": 191,
+    "valles_acertados": 184,
+    "valles_falsos": 1
+   },
+   "5000-16000": {
+    "nmse_db": 2.6,
+    "nivel": 3.94,
+    "valles_reales": 501,
+    "valles_acertados": 498,
+    "valles_falsos": 2
+   }
+  },
+  "energia_fuera_de_meridianos": 0.327
+ },
+ "monitor_en_esquina_sin_girar": {
+  "omni": {
+   "200-5000": {
+    "nmse_db": 3.18,
+    "nivel": 6.61,
+    "valles_reales": 262,
+    "valles_acertados": 230,
+    "valles_falsos": 35
+   },
+   "5000-16000": {
+    "nmse_db": 5.03,
+    "nivel": 7.12,
+    "valles_reales": 632,
+    "valles_acertados": 632,
+    "valles_falsos": 0
+   }
+  },
+  "motor_niveles": {
+   "200-5000": {
+    "nmse_db": -2.67,
+    "nivel": 4.24,
+    "valles_reales": 262,
+    "valles_acertados": 242,
+    "valles_falsos": 23
+   },
+   "5000-16000": {
+    "nmse_db": -0.02,
+    "nivel": 5.01,
+    "valles_reales": 632,
+    "valles_acertados": 632,
+    "valles_falsos": 0
+   }
+  },
+  "meridianos_complejo": {
+   "200-5000": {
+    "nmse_db": -11.15,
+    "nivel": 1.71,
+    "valles_reales": 262,
+    "valles_acertados": 254,
+    "valles_falsos": 13
+   },
+   "5000-16000": {
+    "nmse_db": -3.42,
+    "nivel": 3.32,
+    "valles_reales": 632,
+    "valles_acertados": 632,
+    "valles_falsos": 0
+   }
+  },
+  "sh10": {
+   "200-5000": {
+    "nmse_db": -20.13,
+    "nivel": 0.7,
+    "valles_reales": 262,
+    "valles_acertados": 259,
+    "valles_falsos": 1
+   },
+   "5000-16000": {
+    "nmse_db": -7.83,
+    "nivel": 3.67,
+    "valles_reales": 632,
+    "valles_acertados": 632,
+    "valles_falsos": 0
+   }
+  },
+  "sh10_hibrido": {
+   "200-5000": {
+    "nmse_db": -13.6,
+    "nivel": 1.1,
+    "valles_reales": 262,
+    "valles_acertados": 259,
+    "valles_falsos": 1
+   },
+   "5000-16000": {
+    "nmse_db": 2.55,
+    "nivel": 4.42,
+    "valles_reales": 632,
+    "valles_acertados": 632,
+    "valles_falsos": 0
+   }
+  },
+  "energia_fuera_de_meridianos": 0.532
+ }
+}
