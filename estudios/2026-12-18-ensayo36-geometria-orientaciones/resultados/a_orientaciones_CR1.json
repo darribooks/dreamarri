@@ -1,0 +1,1279 @@
+{
+ "sala": "CR1",
+ "bandas": [
+  "1000-2000",
+  "2000-4000",
+  "4000-8000"
+ ],
+ "ventana_ms": [
+  -0.6,
+  1.6
+ ],
+ "casos": [
+  {
+   "emisor": 2,
+   "receptor": 1,
+   "camino": 0,
+   "superficies": [],
+   "retraso_ms": 0.0,
+   "caminos_en_ventana": 1,
+   "T": [
+    51.7,
+    141.7,
+    128.3,
+    38.3
+   ],
+   "P": [
+    271.1,
+    271.4,
+    88.9,
+    88.6
+   ],
+   "fuera_de_meridiano": [
+    1.1,
+    1.4,
+    1.1,
+    1.4
+   ],
+   "aislamiento": 1.0,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -4.1,
+      "nivel_db": 5.26,
+      "fase_grados": 29.1
+     },
+     "2000-4000": {
+      "residuo_db": -2.73,
+      "nivel_db": 6.02,
+      "fase_grados": 45.8
+     },
+     "4000-8000": {
+      "residuo_db": -0.86,
+      "nivel_db": 7.59,
+      "fase_grados": 81.0
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -9.28,
+      "nivel_db": 0.78,
+      "fase_grados": 29.5
+     },
+     "2000-4000": {
+      "residuo_db": -6.28,
+      "nivel_db": 1.46,
+      "fase_grados": 45.9
+     },
+     "4000-8000": {
+      "residuo_db": -2.33,
+      "nivel_db": 4.34,
+      "fase_grados": 88.9
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -11.69,
+      "nivel_db": 0.68,
+      "fase_grados": 20.3
+     },
+     "2000-4000": {
+      "residuo_db": -7.65,
+      "nivel_db": 1.26,
+      "fase_grados": 34.3
+     },
+     "4000-8000": {
+      "residuo_db": -4.65,
+      "nivel_db": 2.48,
+      "fase_grados": 55.2
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 4.97,
+     "2000-4000": 5.91,
+     "4000-8000": 7.54
+    },
+    "motor_niveles": {
+     "1000-2000": 0.57,
+     "2000-4000": 0.64,
+     "4000-8000": 1.89
+    },
+    "meridianos_complejo": {
+     "1000-2000": 0.57,
+     "2000-4000": 0.64,
+     "4000-8000": 1.91
+    },
+    "repeticion": {
+     "1000-2000": 0.05,
+     "2000-4000": 0.04,
+     "4000-8000": 0.07
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     4.7,
+     -5.46,
+     -4.46,
+     5.22
+    ],
+    [
+     5.41,
+     -6.32,
+     -5.47,
+     6.38
+    ],
+    [
+     7.67,
+     -6.37,
+     -8.63,
+     7.33
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -32.43,
+     "nivel_db": 0.05,
+     "fase_grados": 1.2
+    },
+    "2000-4000": {
+     "residuo_db": -26.25,
+     "nivel_db": 0.05,
+     "fase_grados": 2.4
+    },
+    "4000-8000": {
+     "residuo_db": -20.16,
+     "nivel_db": 0.06,
+     "fase_grados": 5.4
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 1,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 2.49,
+   "caminos_en_ventana": 3,
+   "T": [
+    61.2,
+    127.7,
+    118.8,
+    52.3
+   ],
+   "P": [
+    224.3,
+    217.6,
+    135.7,
+    142.4
+   ],
+   "fuera_de_meridiano": [
+    44.3,
+    37.6,
+    44.3,
+    37.6
+   ],
+   "aislamiento": 0.886,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -7.15,
+      "nivel_db": 3.53,
+      "fase_grados": 16.2
+     },
+     "2000-4000": {
+      "residuo_db": -4.02,
+      "nivel_db": 4.55,
+      "fase_grados": 34.6
+     },
+     "4000-8000": {
+      "residuo_db": -1.69,
+      "nivel_db": 6.44,
+      "fase_grados": 63.3
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -12.67,
+      "nivel_db": 0.65,
+      "fase_grados": 16.3
+     },
+     "2000-4000": {
+      "residuo_db": -7.77,
+      "nivel_db": 1.4,
+      "fase_grados": 34.1
+     },
+     "4000-8000": {
+      "residuo_db": -3.79,
+      "nivel_db": 2.99,
+      "fase_grados": 64.9
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -11.06,
+      "nivel_db": 1.0,
+      "fase_grados": 15.5
+     },
+     "2000-4000": {
+      "residuo_db": -3.95,
+      "nivel_db": 2.8,
+      "fase_grados": 43.8
+     },
+     "4000-8000": {
+      "residuo_db": -2.48,
+      "nivel_db": 5.06,
+      "fase_grados": 69.8
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.33,
+     "2000-4000": 4.34,
+     "4000-8000": 5.96
+    },
+    "motor_niveles": {
+     "1000-2000": 0.3,
+     "2000-4000": 0.59,
+     "4000-8000": 1.17
+    },
+    "meridianos_complejo": {
+     "1000-2000": 0.52,
+     "2000-4000": 0.48,
+     "4000-8000": 1.39
+    },
+    "repeticion": {
+     "1000-2000": 0.02,
+     "2000-4000": 0.04,
+     "4000-8000": 0.05
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     3.07,
+     -4.22,
+     -2.29,
+     3.43
+    ],
+    [
+     4.29,
+     -4.28,
+     -4.41,
+     4.39
+    ],
+    [
+     6.26,
+     -7.22,
+     -4.53,
+     5.5
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -34.01,
+     "nivel_db": 0.05,
+     "fase_grados": 1.6
+    },
+    "2000-4000": {
+     "residuo_db": -27.5,
+     "nivel_db": 0.29,
+     "fase_grados": 3.6
+    },
+    "4000-8000": {
+     "residuo_db": -24.96,
+     "nivel_db": 0.45,
+     "fase_grados": 5.0
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 1,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 3.84,
+   "caminos_en_ventana": 3,
+   "T": [
+    64.5,
+    123.1,
+    115.5,
+    56.9
+   ],
+   "P": [
+    322.8,
+    329.1,
+    37.2,
+    30.9
+   ],
+   "fuera_de_meridiano": [
+    37.2,
+    30.9,
+    37.2,
+    30.9
+   ],
+   "aislamiento": 0.639,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -6.51,
+      "nivel_db": 2.94,
+      "fase_grados": 26.0
+     },
+     "2000-4000": {
+      "residuo_db": -3.02,
+      "nivel_db": 4.99,
+      "fase_grados": 42.7
+     },
+     "4000-8000": {
+      "residuo_db": -0.47,
+      "nivel_db": 10.02,
+      "fase_grados": 74.3
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -6.83,
+      "nivel_db": 3.13,
+      "fase_grados": 30.0
+     },
+     "2000-4000": {
+      "residuo_db": -3.66,
+      "nivel_db": 4.94,
+      "fase_grados": 37.6
+     },
+     "4000-8000": {
+      "residuo_db": -0.77,
+      "nivel_db": 10.37,
+      "fase_grados": 66.6
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -7.12,
+      "nivel_db": 3.03,
+      "fase_grados": 33.5
+     },
+     "2000-4000": {
+      "residuo_db": -2.11,
+      "nivel_db": 6.36,
+      "fase_grados": 55.9
+     },
+     "4000-8000": {
+      "residuo_db": -0.57,
+      "nivel_db": 10.83,
+      "fase_grados": 68.3
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 2.31,
+     "2000-4000": 2.07,
+     "4000-8000": 3.02
+    },
+    "motor_niveles": {
+     "1000-2000": 0.89,
+     "2000-4000": 1.88,
+     "4000-8000": 2.92
+    },
+    "meridianos_complejo": {
+     "1000-2000": 1.64,
+     "2000-4000": 1.74,
+     "4000-8000": 4.28
+    },
+    "repeticion": {
+     "1000-2000": 0.06,
+     "2000-4000": 0.08,
+     "4000-8000": 0.11
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     0.44,
+     -3.33,
+     -0.26,
+     3.16
+    ],
+    [
+     -2.88,
+     -0.83,
+     1.07,
+     2.64
+    ],
+    [
+     -2.17,
+     -3.31,
+     4.44,
+     1.04
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -39.19,
+     "nivel_db": 0.07,
+     "fase_grados": 0.4
+    },
+    "2000-4000": {
+     "residuo_db": -28.64,
+     "nivel_db": 0.28,
+     "fase_grados": 2.2
+    },
+    "4000-8000": {
+     "residuo_db": -21.98,
+     "nivel_db": 0.48,
+     "fase_grados": 4.9
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 1,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_tablesEquipment"
+   ],
+   "retraso_ms": 6.47,
+   "caminos_en_ventana": 7,
+   "T": [
+    100.2,
+    169.8,
+    79.8,
+    10.2
+   ],
+   "P": [
+    270.5,
+    87.1,
+    89.5,
+    272.9
+   ],
+   "fuera_de_meridiano": [
+    0.5,
+    2.9,
+    0.5,
+    2.9
+   ],
+   "aislamiento": 0.346,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -3.85,
+      "nivel_db": 3.92,
+      "fase_grados": 31.7
+     },
+     "2000-4000": {
+      "residuo_db": -1.38,
+      "nivel_db": 6.2,
+      "fase_grados": 62.3
+     },
+     "4000-8000": {
+      "residuo_db": -0.82,
+      "nivel_db": 9.2,
+      "fase_grados": 71.3
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -7.14,
+      "nivel_db": 2.18,
+      "fase_grados": 32.7
+     },
+     "2000-4000": {
+      "residuo_db": -4.35,
+      "nivel_db": 6.05,
+      "fase_grados": 65.2
+     },
+     "4000-8000": {
+      "residuo_db": -1.79,
+      "nivel_db": 9.47,
+      "fase_grados": 72.4
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -6.94,
+      "nivel_db": 2.76,
+      "fase_grados": 31.0
+     },
+     "2000-4000": {
+      "residuo_db": -4.5,
+      "nivel_db": 6.01,
+      "fase_grados": 65.2
+     },
+     "4000-8000": {
+      "residuo_db": -2.36,
+      "nivel_db": 9.85,
+      "fase_grados": 60.2
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.7,
+     "2000-4000": 4.84,
+     "4000-8000": 2.0
+    },
+    "motor_niveles": {
+     "1000-2000": 1.13,
+     "2000-4000": 1.8,
+     "4000-8000": 5.08
+    },
+    "meridianos_complejo": {
+     "1000-2000": 1.23,
+     "2000-4000": 2.17,
+     "4000-8000": 5.61
+    },
+    "repeticion": {
+     "1000-2000": 2.36,
+     "2000-4000": 0.81,
+     "4000-8000": 0.92
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     -2.48,
+     -3.28,
+     -0.37,
+     6.13
+    ],
+    [
+     -3.69,
+     -4.88,
+     1.16,
+     7.41
+    ],
+    [
+     -2.68,
+     0.41,
+     -0.62,
+     2.89
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -7.1,
+     "nivel_db": 3.67,
+     "fase_grados": 28.1
+    },
+    "2000-4000": {
+     "residuo_db": -5.46,
+     "nivel_db": 6.63,
+     "fase_grados": 53.2
+    },
+    "4000-8000": {
+     "residuo_db": -6.67,
+     "nivel_db": 3.03,
+     "fase_grados": 23.9
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 1,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 7.9,
+   "caminos_en_ventana": 7,
+   "T": [
+    144.7,
+    54.7,
+    35.3,
+    125.3
+   ],
+   "P": [
+    89.2,
+    89.4,
+    270.8,
+    270.6
+   ],
+   "fuera_de_meridiano": [
+    0.8,
+    0.6,
+    0.8,
+    0.6
+   ],
+   "aislamiento": 0.719,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -3.21,
+      "nivel_db": 4.79,
+      "fase_grados": 40.4
+     },
+     "2000-4000": {
+      "residuo_db": -1.3,
+      "nivel_db": 6.23,
+      "fase_grados": 47.8
+     },
+     "4000-8000": {
+      "residuo_db": -0.64,
+      "nivel_db": 8.33,
+      "fase_grados": 64.5
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -2.6,
+      "nivel_db": 5.36,
+      "fase_grados": 52.0
+     },
+     "2000-4000": {
+      "residuo_db": -1.89,
+      "nivel_db": 6.04,
+      "fase_grados": 52.1
+     },
+     "4000-8000": {
+      "residuo_db": -1.04,
+      "nivel_db": 10.05,
+      "fase_grados": 66.5
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -2.69,
+      "nivel_db": 6.43,
+      "fase_grados": 35.6
+     },
+     "2000-4000": {
+      "residuo_db": -2.41,
+      "nivel_db": 5.16,
+      "fase_grados": 45.6
+     },
+     "4000-8000": {
+      "residuo_db": -1.63,
+      "nivel_db": 8.31,
+      "fase_grados": 66.0
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.97,
+     "2000-4000": 3.24,
+     "4000-8000": 2.98
+    },
+    "motor_niveles": {
+     "1000-2000": 4.58,
+     "2000-4000": 0.81,
+     "4000-8000": 1.4
+    },
+    "meridianos_complejo": {
+     "1000-2000": 6.24,
+     "2000-4000": 1.25,
+     "4000-8000": 0.39
+    },
+    "repeticion": {
+     "1000-2000": 0.53,
+     "2000-4000": 2.12,
+     "4000-8000": 1.74
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     2.77,
+     -6.5,
+     0.11,
+     3.62
+    ],
+    [
+     -5.42,
+     0.42,
+     2.48,
+     2.52
+    ],
+    [
+     -4.95,
+     1.06,
+     3.0,
+     0.9
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -11.99,
+     "nivel_db": 3.86,
+     "fase_grados": 28.3
+    },
+    "2000-4000": {
+     "residuo_db": -6.88,
+     "nivel_db": 2.84,
+     "fase_grados": 22.1
+    },
+    "4000-8000": {
+     "residuo_db": -7.17,
+     "nivel_db": 3.48,
+     "fase_grados": 24.1
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 2,
+   "camino": 0,
+   "superficies": [],
+   "retraso_ms": 0.0,
+   "caminos_en_ventana": 1,
+   "T": [
+    0.7,
+    90.0,
+    179.3,
+    90.0
+   ],
+   "P": [
+    360.0,
+    270.7,
+    0.0,
+    89.3
+   ],
+   "fuera_de_meridiano": [
+    0.0,
+    0.7,
+    0.0,
+    0.7
+   ],
+   "aislamiento": 1.0,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -1.91,
+      "nivel_db": 3.08,
+      "fase_grados": 50.6
+     },
+     "2000-4000": {
+      "residuo_db": -1.76,
+      "nivel_db": 5.34,
+      "fase_grados": 54.6
+     },
+     "4000-8000": {
+      "residuo_db": -1.52,
+      "nivel_db": 7.81,
+      "fase_grados": 53.4
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -4.13,
+      "nivel_db": 2.07,
+      "fase_grados": 57.8
+     },
+     "2000-4000": {
+      "residuo_db": -8.09,
+      "nivel_db": 1.05,
+      "fase_grados": 54.6
+     },
+     "4000-8000": {
+      "residuo_db": -8.37,
+      "nivel_db": 2.12,
+      "fase_grados": 59.9
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -5.27,
+      "nivel_db": 1.51,
+      "fase_grados": 44.8
+     },
+     "2000-4000": {
+      "residuo_db": -4.86,
+      "nivel_db": 1.55,
+      "fase_grados": 95.5
+     },
+     "4000-8000": {
+      "residuo_db": -7.74,
+      "nivel_db": 2.33,
+      "fase_grados": 60.9
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.51,
+     "2000-4000": 6.12,
+     "4000-8000": 8.49
+    },
+    "motor_niveles": {
+     "1000-2000": 0.45,
+     "2000-4000": 0.84,
+     "4000-8000": 1.76
+    },
+    "meridianos_complejo": {
+     "1000-2000": 0.44,
+     "2000-4000": 0.78,
+     "4000-8000": 1.74
+    },
+    "repeticion": {
+     "1000-2000": 0.04,
+     "2000-4000": 0.04,
+     "4000-8000": 0.04
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     6.01,
+     -1.19,
+     -2.75,
+     -2.07
+    ],
+    [
+     10.34,
+     -1.68,
+     -5.49,
+     -3.17
+    ],
+    [
+     12.9,
+     0.34,
+     -10.73,
+     -2.52
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -37.02,
+     "nivel_db": 0.04,
+     "fase_grados": 0.9
+    },
+    "2000-4000": {
+     "residuo_db": -34.02,
+     "nivel_db": 0.04,
+     "fase_grados": 1.8
+    },
+    "4000-8000": {
+     "residuo_db": -28.54,
+     "nivel_db": 0.05,
+     "fase_grados": 3.8
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 2,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 2.0,
+   "caminos_en_ventana": 3,
+   "T": [
+    31.6,
+    90.0,
+    148.4,
+    90.0
+   ],
+   "P": [
+    180.0,
+    238.4,
+    180.0,
+    121.6
+   ],
+   "fuera_de_meridiano": [
+    0.0,
+    31.6,
+    0.0,
+    31.6
+   ],
+   "aislamiento": 0.673,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -3.38,
+      "nivel_db": 2.92,
+      "fase_grados": 36.9
+     },
+     "2000-4000": {
+      "residuo_db": -2.49,
+      "nivel_db": 5.03,
+      "fase_grados": 49.2
+     },
+     "4000-8000": {
+      "residuo_db": -1.54,
+      "nivel_db": 5.75,
+      "fase_grados": 60.4
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -5.73,
+      "nivel_db": 1.59,
+      "fase_grados": 42.5
+     },
+     "2000-4000": {
+      "residuo_db": -5.04,
+      "nivel_db": 3.81,
+      "fase_grados": 51.5
+     },
+     "4000-8000": {
+      "residuo_db": -4.69,
+      "nivel_db": 2.72,
+      "fase_grados": 66.4
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -8.56,
+      "nivel_db": 1.98,
+      "fase_grados": 20.8
+     },
+     "2000-4000": {
+      "residuo_db": -4.27,
+      "nivel_db": 6.32,
+      "fase_grados": 63.7
+     },
+     "4000-8000": {
+      "residuo_db": -4.85,
+      "nivel_db": 4.74,
+      "fase_grados": 58.1
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.22,
+     "2000-4000": 3.93,
+     "4000-8000": 6.52
+    },
+    "motor_niveles": {
+     "1000-2000": 0.53,
+     "2000-4000": 1.6,
+     "4000-8000": 1.6
+    },
+    "meridianos_complejo": {
+     "1000-2000": 0.78,
+     "2000-4000": 1.56,
+     "4000-8000": 1.39
+    },
+    "repeticion": {
+     "1000-2000": 0.01,
+     "2000-4000": 0.06,
+     "4000-8000": 0.01
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     5.3,
+     -0.47,
+     -3.26,
+     -1.57
+    ],
+    [
+     6.69,
+     -1.29,
+     -3.38,
+     -2.02
+    ],
+    [
+     9.27,
+     1.09,
+     -9.0,
+     -1.36
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -39.37,
+     "nivel_db": 0.02,
+     "fase_grados": 0.9
+    },
+    "2000-4000": {
+     "residuo_db": -33.43,
+     "nivel_db": 0.29,
+     "fase_grados": 1.7
+    },
+    "4000-8000": {
+     "residuo_db": -29.67,
+     "nivel_db": 0.42,
+     "fase_grados": 3.7
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 2,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 3.15,
+   "caminos_en_ventana": 3,
+   "T": [
+    38.3,
+    90.0,
+    141.7,
+    90.0
+   ],
+   "P": [
+    360.0,
+    308.3,
+    0.0,
+    51.7
+   ],
+   "fuera_de_meridiano": [
+    0.0,
+    38.3,
+    0.0,
+    38.3
+   ],
+   "aislamiento": 0.551,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -3.25,
+      "nivel_db": 2.85,
+      "fase_grados": 32.2
+     },
+     "2000-4000": {
+      "residuo_db": -2.2,
+      "nivel_db": 3.84,
+      "fase_grados": 38.9
+     },
+     "4000-8000": {
+      "residuo_db": -1.56,
+      "nivel_db": 5.95,
+      "fase_grados": 60.6
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -4.64,
+      "nivel_db": 2.87,
+      "fase_grados": 45.1
+     },
+     "2000-4000": {
+      "residuo_db": -3.38,
+      "nivel_db": 3.87,
+      "fase_grados": 45.9
+     },
+     "4000-8000": {
+      "residuo_db": -2.38,
+      "nivel_db": 5.32,
+      "fase_grados": 68.1
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -4.8,
+      "nivel_db": 2.57,
+      "fase_grados": 38.2
+     },
+     "2000-4000": {
+      "residuo_db": -2.62,
+      "nivel_db": 5.12,
+      "fase_grados": 55.4
+     },
+     "4000-8000": {
+      "residuo_db": -3.68,
+      "nivel_db": 3.61,
+      "fase_grados": 54.0
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 3.74,
+     "2000-4000": 3.18,
+     "4000-8000": 4.94
+    },
+    "motor_niveles": {
+     "1000-2000": 1.74,
+     "2000-4000": 2.21,
+     "4000-8000": 2.3
+    },
+    "meridianos_complejo": {
+     "1000-2000": 1.98,
+     "2000-4000": 2.12,
+     "4000-8000": 2.48
+    },
+    "repeticion": {
+     "1000-2000": 0.03,
+     "2000-4000": 0.08,
+     "4000-8000": 0.05
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     6.38,
+     -1.06,
+     -2.57,
+     -2.75
+    ],
+    [
+     5.49,
+     -2.05,
+     -1.47,
+     -1.97
+    ],
+    [
+     7.67,
+     0.77,
+     -5.36,
+     -3.08
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -47.23,
+     "nivel_db": 0.03,
+     "fase_grados": 0.2
+    },
+    "2000-4000": {
+     "residuo_db": -33.95,
+     "nivel_db": 0.13,
+     "fase_grados": 1.1
+    },
+    "4000-8000": {
+     "residuo_db": -28.46,
+     "nivel_db": 0.25,
+     "fase_grados": 3.2
+    }
+   }
+  },
+  {
+   "emisor": 2,
+   "receptor": 2,
+   "camino": 1,
+   "superficies": [
+    "mat_CR1_concrete"
+   ],
+   "retraso_ms": 6.79,
+   "caminos_en_ventana": 4,
+   "T": [
+    114.8,
+    24.8,
+    65.2,
+    155.2
+   ],
+   "P": [
+    89.5,
+    89.0,
+    270.5,
+    271.0
+   ],
+   "fuera_de_meridiano": [
+    0.5,
+    1.0,
+    0.5,
+    1.0
+   ],
+   "aislamiento": 0.851,
+   "metodos": {
+    "omni": {
+     "1000-2000": {
+      "residuo_db": -2.33,
+      "nivel_db": 6.16,
+      "fase_grados": 55.5
+     },
+     "2000-4000": {
+      "residuo_db": -1.71,
+      "nivel_db": 5.82,
+      "fase_grados": 66.6
+     },
+     "4000-8000": {
+      "residuo_db": -2.46,
+      "nivel_db": 5.38,
+      "fase_grados": 46.9
+     }
+    },
+    "motor_niveles": {
+     "1000-2000": {
+      "residuo_db": -2.58,
+      "nivel_db": 6.02,
+      "fase_grados": 54.3
+     },
+     "2000-4000": {
+      "residuo_db": -6.35,
+      "nivel_db": 2.75,
+      "fase_grados": 62.0
+     },
+     "4000-8000": {
+      "residuo_db": -4.23,
+      "nivel_db": 4.87,
+      "fase_grados": 56.9
+     }
+    },
+    "meridianos_complejo": {
+     "1000-2000": {
+      "residuo_db": -2.62,
+      "nivel_db": 5.83,
+      "fase_grados": 49.6
+     },
+     "2000-4000": {
+      "residuo_db": -4.4,
+      "nivel_db": 3.71,
+      "fase_grados": 64.6
+     },
+     "4000-8000": {
+      "residuo_db": -2.06,
+      "nivel_db": 6.93,
+      "fase_grados": 85.4
+     }
+    }
+   },
+   "niveles_rms_db": {
+    "omni": {
+     "1000-2000": 1.32,
+     "2000-4000": 5.75,
+     "4000-8000": 3.87
+    },
+    "motor_niveles": {
+     "1000-2000": 2.57,
+     "2000-4000": 1.24,
+     "4000-8000": 1.83
+    },
+    "meridianos_complejo": {
+     "1000-2000": 2.66,
+     "2000-4000": 0.89,
+     "4000-8000": 1.98
+    },
+    "repeticion": {
+     "1000-2000": 0.09,
+     "2000-4000": 0.15,
+     "4000-8000": 0.1
+    }
+   },
+   "niveles_medidos_db": [
+    [
+     -0.67,
+     1.41,
+     -1.84,
+     1.1
+    ],
+    [
+     -1.69,
+     7.74,
+     2.04,
+     -8.09
+    ],
+    [
+     -1.76,
+     5.34,
+     1.53,
+     -5.11
+    ]
+   ],
+   "repeticion": {
+    "1000-2000": {
+     "residuo_db": -26.94,
+     "nivel_db": 0.45,
+     "fase_grados": 4.1
+    },
+    "2000-4000": {
+     "residuo_db": -25.49,
+     "nivel_db": 0.21,
+     "fase_grados": 3.3
+    },
+    "4000-8000": {
+     "residuo_db": -19.63,
+     "nivel_db": 0.42,
+     "fase_grados": 7.6
+    }
+   }
+  }
+ ]
+}

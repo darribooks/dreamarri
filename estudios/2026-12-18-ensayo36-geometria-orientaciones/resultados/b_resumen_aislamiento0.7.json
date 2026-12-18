@@ -1,0 +1,652 @@
+{
+ "criterio": {
+  "aislamiento_min": 0.7,
+  "repeticion_max_db": 0.5,
+  "en_meridianos": "distancia < 5° en las 4 orientaciones",
+  "fuera": "distancia ≥ 10° en alguna orientación"
+ },
+ "salas": {
+  "CR1": {
+   "en_meridianos": {
+    "n": 3,
+    "ventanas": [
+     {
+      "emisor": 2,
+      "receptor": 1,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 0.9,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 2,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 0.7,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR1_concrete"
+      ],
+      "retraso_ms": 6.79,
+      "dist_meridiano_max": 0.5,
+      "aislamiento": 0.851
+     }
+    ],
+    "niveles_rms_db": {
+     "omni": {
+      "1000-2000": 3.27,
+      "2000-4000": 5.93,
+      "4000-8000": 6.63
+     },
+     "motor_niveles": {
+      "1000-2000": 1.2,
+      "2000-4000": 0.91,
+      "4000-8000": 1.83
+     },
+     "meridianos_complejo": {
+      "1000-2000": 1.22,
+      "2000-4000": 0.77,
+      "4000-8000": 1.88
+     },
+     "repeticion": {
+      "1000-2000": 0.06,
+      "2000-4000": 0.08,
+      "4000-8000": 0.07
+     }
+    },
+    "n_por_modelo": {
+     "omni": 3,
+     "motor_niveles": 3,
+     "meridianos_complejo": 3,
+     "repeticion": 3
+    },
+    "residuo_complejo_db": {
+     "omni": {
+      "1000-2000": -2.78,
+      "2000-4000": -2.07,
+      "4000-8000": -1.61
+     },
+     "motor_niveles": {
+      "1000-2000": -5.33,
+      "2000-4000": -6.91,
+      "4000-8000": -4.98
+     },
+     "meridianos_complejo": {
+      "1000-2000": -6.53,
+      "2000-4000": -5.64,
+      "4000-8000": -4.82
+     },
+     "repeticion": {
+      "1000-2000": -32.13,
+      "2000-4000": -28.59,
+      "4000-8000": -22.78
+     }
+    },
+    "niveles_dt_db": {
+     "omni": {
+      "1000-2000": 1.5,
+      "2000-4000": 0.15,
+      "4000-8000": 1.99
+     },
+     "motor_niveles": {
+      "1000-2000": 0.97,
+      "2000-4000": 0.25,
+      "4000-8000": 0.05
+     },
+     "meridianos_complejo": {
+      "1000-2000": 1.02,
+      "2000-4000": 0.1,
+      "4000-8000": 0.1
+     }
+    }
+   },
+   "fuera_de_meridianos": {
+    "n": 1,
+    "ventanas": [
+     {
+      "emisor": 2,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR1_concrete"
+      ],
+      "retraso_ms": 2.49,
+      "dist_meridiano_max": 37.7,
+      "aislamiento": 0.886
+     }
+    ],
+    "niveles_rms_db": {
+     "omni": {
+      "1000-2000": 3.33,
+      "2000-4000": 4.34,
+      "4000-8000": 5.96
+     },
+     "motor_niveles": {
+      "1000-2000": 0.3,
+      "2000-4000": 0.59,
+      "4000-8000": 1.17
+     },
+     "meridianos_complejo": {
+      "1000-2000": 0.52,
+      "2000-4000": 0.48,
+      "4000-8000": 1.39
+     },
+     "repeticion": {
+      "1000-2000": 0.02,
+      "2000-4000": 0.04,
+      "4000-8000": 0.05
+     }
+    },
+    "n_por_modelo": {
+     "omni": 1,
+     "motor_niveles": 1,
+     "meridianos_complejo": 1,
+     "repeticion": 1
+    },
+    "residuo_complejo_db": {
+     "omni": {
+      "1000-2000": -7.15,
+      "2000-4000": -4.02,
+      "4000-8000": -1.69
+     },
+     "motor_niveles": {
+      "1000-2000": -12.67,
+      "2000-4000": -7.77,
+      "4000-8000": -3.79
+     },
+     "meridianos_complejo": {
+      "1000-2000": -11.06,
+      "2000-4000": -3.95,
+      "4000-8000": -2.48
+     },
+     "repeticion": {
+      "1000-2000": -34.01,
+      "2000-4000": -27.5,
+      "4000-8000": -24.96
+     }
+    },
+    "niveles_dt_db": {
+     "omni": {
+      "1000-2000": 0.0,
+      "2000-4000": 0.0,
+      "4000-8000": 0.0
+     },
+     "motor_niveles": {
+      "1000-2000": 0.0,
+      "2000-4000": 0.0,
+      "4000-8000": 0.0
+     },
+     "meridianos_complejo": {
+      "1000-2000": 0.0,
+      "2000-4000": 0.0,
+      "4000-8000": 0.0
+     }
+    }
+   }
+  },
+  "CR4": {
+   "en_meridianos": {
+    "n": 18,
+    "ventanas": [
+     {
+      "emisor": 1,
+      "receptor": 1,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 4.0,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 26.89,
+      "dist_meridiano_max": 2.1,
+      "aislamiento": 0.796
+     },
+     {
+      "emisor": 1,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 35.31,
+      "dist_meridiano_max": 4.8,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR4_brickwall"
+      ],
+      "retraso_ms": 28.84,
+      "dist_meridiano_max": 3.1,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR4_concrete"
+      ],
+      "retraso_ms": 37.68,
+      "dist_meridiano_max": 0.4,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 3,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 2.3,
+      "aislamiento": 0.976
+     },
+     {
+      "emisor": 1,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_brickwall"
+      ],
+      "retraso_ms": 29.86,
+      "dist_meridiano_max": 3.3,
+      "aislamiento": 0.745
+     },
+     {
+      "emisor": 1,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 37.13,
+      "dist_meridiano_max": 3.5,
+      "aislamiento": 0.971
+     },
+     {
+      "emisor": 1,
+      "receptor": 5,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 1.6,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 5,
+      "superficies": [
+       "mat_CR4_brickwall"
+      ],
+      "retraso_ms": 18.29,
+      "dist_meridiano_max": 1.1,
+      "aislamiento": 0.724
+     },
+     {
+      "emisor": 2,
+      "receptor": 1,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 3.3,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR4_brickwall"
+      ],
+      "retraso_ms": 21.52,
+      "dist_meridiano_max": 4.8,
+      "aislamiento": 0.93
+     },
+     {
+      "emisor": 2,
+      "receptor": 3,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 2.8,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 11.06,
+      "dist_meridiano_max": 2.2,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_concrete"
+      ],
+      "retraso_ms": 36.11,
+      "dist_meridiano_max": 3.3,
+      "aislamiento": 0.965
+     },
+     {
+      "emisor": 2,
+      "receptor": 4,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 4.0,
+      "aislamiento": 1.001
+     },
+     {
+      "emisor": 2,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_brickwall"
+      ],
+      "retraso_ms": 34.88,
+      "dist_meridiano_max": 2.1,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 5,
+      "superficies": [],
+      "retraso_ms": 0.0,
+      "dist_meridiano_max": 1.1,
+      "aislamiento": 0.759
+     }
+    ],
+    "niveles_rms_db": {
+     "omni": {
+      "1000-2000": 2.95,
+      "2000-4000": 5.02,
+      "4000-8000": 5.16
+     },
+     "motor_niveles": {
+      "1000-2000": 2.39,
+      "2000-4000": 2.76,
+      "4000-8000": 3.51
+     },
+     "meridianos_complejo": {
+      "1000-2000": 2.43,
+      "2000-4000": 2.8,
+      "4000-8000": 3.45
+     }
+    },
+    "n_por_modelo": {
+     "omni": 18,
+     "motor_niveles": 18,
+     "meridianos_complejo": 18
+    },
+    "residuo_complejo_db": {
+     "omni": {
+      "1000-2000": -0.75,
+      "2000-4000": -1.55,
+      "4000-8000": -1.28
+     },
+     "motor_niveles": {
+      "1000-2000": -1.96,
+      "2000-4000": -4.34,
+      "4000-8000": -4.19
+     },
+     "meridianos_complejo": {
+      "1000-2000": -1.95,
+      "2000-4000": -4.05,
+      "4000-8000": -3.53
+     }
+    },
+    "niveles_dt_db": {
+     "omni": {
+      "1000-2000": 1.05,
+      "2000-4000": 1.73,
+      "4000-8000": 1.79
+     },
+     "motor_niveles": {
+      "1000-2000": 1.63,
+      "2000-4000": 1.86,
+      "4000-8000": 1.5
+     },
+     "meridianos_complejo": {
+      "1000-2000": 1.61,
+      "2000-4000": 1.86,
+      "4000-8000": 1.51
+     }
+    }
+   },
+   "fuera_de_meridianos": {
+    "n": 17,
+    "ventanas": [
+     {
+      "emisor": 1,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.88,
+      "dist_meridiano_max": 17.0,
+      "aislamiento": 0.991
+     },
+     {
+      "emisor": 1,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR4_linoleum"
+      ],
+      "retraso_ms": 1.5,
+      "dist_meridiano_max": 15.8,
+      "aislamiento": 0.981
+     },
+     {
+      "emisor": 1,
+      "receptor": 2,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 18.78,
+      "dist_meridiano_max": 40.0,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.32,
+      "dist_meridiano_max": 11.6,
+      "aislamiento": 0.977
+     },
+     {
+      "emisor": 1,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 22.13,
+      "dist_meridiano_max": 30.8,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 24.84,
+      "dist_meridiano_max": 29.5,
+      "aislamiento": 0.798
+     },
+     {
+      "emisor": 1,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 2.93,
+      "dist_meridiano_max": 27.9,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 1,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 38.66,
+      "dist_meridiano_max": 20.3,
+      "aislamiento": 0.958
+     },
+     {
+      "emisor": 1,
+      "receptor": 5,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.56,
+      "dist_meridiano_max": 12.5,
+      "aislamiento": 0.97
+     },
+     {
+      "emisor": 1,
+      "receptor": 5,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 26.75,
+      "dist_meridiano_max": 11.4,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.67,
+      "dist_meridiano_max": 13.6,
+      "aislamiento": 0.991
+     },
+     {
+      "emisor": 2,
+      "receptor": 1,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 18.37,
+      "dist_meridiano_max": 13.9,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.73,
+      "dist_meridiano_max": 13.6,
+      "aislamiento": 0.983
+     },
+     {
+      "emisor": 2,
+      "receptor": 3,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 27.89,
+      "dist_meridiano_max": 36.1,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_seating"
+      ],
+      "retraso_ms": 1.54,
+      "dist_meridiano_max": 13.6,
+      "aislamiento": 0.966
+     },
+     {
+      "emisor": 2,
+      "receptor": 4,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 25.01,
+      "dist_meridiano_max": 28.8,
+      "aislamiento": 1.0
+     },
+     {
+      "emisor": 2,
+      "receptor": 5,
+      "superficies": [
+       "mat_CR4_whitePanels"
+      ],
+      "retraso_ms": 14.73,
+      "dist_meridiano_max": 31.7,
+      "aislamiento": 1.0
+     }
+    ],
+    "niveles_rms_db": {
+     "omni": {
+      "1000-2000": 2.62,
+      "2000-4000": 4.06,
+      "4000-8000": 4.77
+     },
+     "motor_niveles": {
+      "1000-2000": 2.35,
+      "2000-4000": 3.22,
+      "4000-8000": 2.86
+     },
+     "meridianos_complejo": {
+      "1000-2000": 2.36,
+      "2000-4000": 3.36,
+      "4000-8000": 3.08
+     }
+    },
+    "n_por_modelo": {
+     "omni": 17,
+     "motor_niveles": 17,
+     "meridianos_complejo": 17
+    },
+    "residuo_complejo_db": {
+     "omni": {
+      "1000-2000": -1.24,
+      "2000-4000": -1.48,
+      "4000-8000": -1.49
+     },
+     "motor_niveles": {
+      "1000-2000": -1.92,
+      "2000-4000": -2.54,
+      "4000-8000": -3.07
+     },
+     "meridianos_complejo": {
+      "1000-2000": -1.98,
+      "2000-4000": -2.31,
+      "4000-8000": -3.07
+     }
+    },
+    "niveles_dt_db": {
+     "omni": {
+      "1000-2000": 1.31,
+      "2000-4000": 1.67,
+      "4000-8000": 1.85
+     },
+     "motor_niveles": {
+      "1000-2000": 1.24,
+      "2000-4000": 2.17,
+      "4000-8000": 1.81
+     },
+     "meridianos_complejo": {
+      "1000-2000": 1.23,
+      "2000-4000": 2.29,
+      "4000-8000": 1.96
+     }
+    }
+   }
+  }
+ }
+}

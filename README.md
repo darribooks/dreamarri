@@ -6,6 +6,7 @@ Investigación acústica del motor de Dreamarri.
 
 | Fecha | Estudio | Qué contiene |
 | --- | --- | --- |
+| 2026-12-18 | [Ensayo 36 · Geometría real de BRAS y directividad en salas medidas](estudios/2026-12-18-ensayo36-geometria-orientaciones/) | Lector propio de los .skp de BRAS (áreas iguales a las publicadas en CR1 y CR4); prueba de orientaciones del 8020c en CR1 y CR4: en nivel, la directividad explica el giro igual dentro y fuera de los meridianos; la fase no se puede validar por la colocación del altavoz |
 | 2026-12-18 | [Ensayo 35 · Sala medida, RIR2FDN y teoría FDTD](estudios/2026-12-18-ensayo35-sala-fdn-teoria/) | Intento de validar la directividad fuera de meridianos en BRAS CR1 (bloqueado por la escena), qué parte de RIR2FDN depende de la IR y error R frente a D en la cola, contraste del motor de ondas con el marco de Hamilton (DAFx17) |
 | 2026-12-18 | [Ensayo 34 · Directividad completa del altavoz](estudios/2026-12-18-ensayo34-directividad/) | Prioridad 1: armónicos esféricos con fase y centro acústico, reconstrucción desde polares H/V, efecto en una sala construida y coste en el motor JS |
 | 2026-12-18 | [Mapa de frentes abiertos de G2](estudios/2026-12-18-mapa-frentes-g2/) | Objetivo del motor, nivel de cálculo actual, lectura de los PDF (FDN entrenables), prioridades 1–6 y los tres objetivos: emisión, impedancia compleja y síntesis desde cero |
