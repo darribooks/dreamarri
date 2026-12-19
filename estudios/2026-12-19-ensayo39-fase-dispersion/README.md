@@ -47,6 +47,25 @@ melamina y dos de lana de vidrio, con fondo rígido, de 200 a 4000 Hz cada 4 Hz,
   validación cruzada entre familias. Lo elegido con melamina empeora la lana (8,25° frente a 5,60°), y lo elegido
   con lana mejora la melamina (12,03° frente a 16,52°). Como no mejora en las dos direcciones, no se cambia.
 
+### Comprobación con el archivo original de Zenodo (V5)
+
+V1 leía la conversión de estos datos que hay en la carpeta privada de G2. V5 lee directamente el `dataset.zip`
+original. Su md5 (`a2706f38b7145dcd5b8ed168b935e1fc`) es el que publica Zenodo.
+
+- **Conversión de G2:** el R complejo coincide con el original hasta 7·10⁻⁹ (redondeo a 8 decimales). No está
+  conjugado, y los parámetros y espesores son los mismos.
+- **V1 repetido solo con el original:** sale idéntico en los 196 números de `v1_fase_tubo.json`. La tabla de arriba
+  no depende de la conversión de G2.
+- **Condiciones de medida:** los registros de las cinco medidas confirman el aire supuesto (23 °C y 100,9 kPa). El
+  generador corta por debajo de 200 Hz, que es donde empieza V1.
+- **Tramo 580–620 Hz:** el README del conjunto de datos no lo menciona. En los datos, la medida es entre 1,5 y 2 veces
+  más rugosa ahí que entre 500 y 700 Hz. Incluirlo cambia poco: 5,02° frente a 5,06° con el JCA propio, y 76,94°
+  frente a 77,49° sin modelo de fase.
+- **Banda hasta 4520 Hz** (el final del archivo): 5,75° con el JCA propio, 11,74° con JCA simple y 76,86° sin modelo
+  de fase. El orden de las clases no cambia.
+- **Medias de los autores:** el archivo de medias de la melamina difiere un 0,3 % en σ y en α∞ de la media de las
+  tres probetas, que es la que usa la biblioteca. La diferencia es pequeña frente a la dispersión entre probetas.
+
 ## 2. Incidencia oblicua
 
 En la placa RockFon Sonar G de BRAS se ajusta σ solo a la medida de tubo a 0° (error 0,045) y se predicen 30°, 45° y
@@ -101,6 +120,7 @@ python experimentos/v2_rockfon_angulo.py
 python experimentos/v3_jca_simple.py
 python experimentos/v4_dispersion_bras.py
 python experimentos/figura.py
+GABORIT_ZIP=/ruta/gaborit-3967083.zip python experimentos/v5_original_zenodo.py
 ```
 
 Los datos de terceros no están en el repositorio: `datos/LEEME.md` dice cuáles son y dónde ponerlos. Todo el código es
