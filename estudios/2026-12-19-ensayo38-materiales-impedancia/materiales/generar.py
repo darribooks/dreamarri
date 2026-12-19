@@ -10,9 +10,9 @@ from pathlib import Path
 import numpy as np
 from . import modelos as M
 from . import ajuste as AJ
-from .catalogo import MATERIALES, FUENTES
+from .catalogo import MATERIALES, FUENTES, CLASES_FASE, CLASE_FASE_SIN_FASE
 
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 
 
 def resolver_todo(guardados=None):
@@ -33,7 +33,8 @@ def tabla(m):
                 zeta_re=np.round(r['zeta'].real, 6).tolist(), zeta_im=np.round(r['zeta'].imag, 6).tolist(),
                 R0_modulo=np.round(np.abs(r['R0']), 6).tolist(), R0_fase_grados=np.round(np.degrees(np.angle(r['R0'])), 4).tolist(),
                 alfa0=np.round(r['alfa0'], 6).tolist(), alfa_est=np.round(r['alfa_est'], 6).tolist(),
-                alfa0_banda=np.round(a0b, 6).tolist(), alfa_est_banda=np.round(aeb, 6).tolist()), nom
+                alfa0_banda=np.round(a0b, 6).tolist(), alfa_est_banda=np.round(aeb, 6).tolist(),
+                dispersion=np.round(M.dispersion(fc, m.get('profundidad', 0.0)), 4).tolist()), nom
 
 
 def comprobar(m):
@@ -87,8 +88,11 @@ def generar(carpeta, publico=True, guardados=None):
                  ideal=m.get('ideal'), construccion=dict(capas=m.get('capas', []), fondo=m.get('fondo', 'rigido'), paralelo=m.get('paralelo', [])),
                  parametros_ajustados=(inf or {}).get('parametros'), parametros_en_limite=(inf or {}).get('en_limite'),
                  validacion=val, pasividad=chk,
+                 profundidad=m.get('profundidad'), origen_profundidad=m.get('origen_profundidad'),
+                 clase_fase=m.get('clase_fase'), incertidumbre_fase_grados=CLASES_FASE[m['clase_fase']]['grados'],
                  octavas=dict(f=M.OCTAVAS, alfa_est=[round(oct_est[o], 4) for o in M.OCTAVAS],
-                              alfa0=[round(oct_0[o], 4) for o in M.OCTAVAS]),
+                              alfa0=[round(oct_0[o], 4) for o in M.OCTAVAS],
+                              dispersion=[round(float(x), 4) for x in M.dispersion(np.array(M.OCTAVAS, float), m.get('profundidad', 0.0))]),
                  tercios=t)
         salida.append(e)
         for i, f in enumerate(nom):
@@ -98,6 +102,8 @@ def generar(carpeta, publico=True, guardados=None):
                aire={k: (float(v) if not isinstance(v, str) else v) for k, v in M.AIRE.items()},
                bandas='tercios de octava ISO 266 (base 10), 20 Hz – 20 kHz; ζ, R0, α0 y α_est en la frecuencia central; '
                       '*_banda = media de 7 puntos en el tercio',
+               dispersion='s = mín(0,99; máx(0,05; 0,5·√(h·f/343))) con h = profundidad característica (regla de BRAS, ensayo 39)',
+               clases_fase=CLASES_FASE, fase_sin_modelo_grados=CLASE_FASE_SIN_FASE,
                fuentes=FUENTES, materiales=salida)
     (carpeta / 'materiales_acusticos.json').write_text(json.dumps(doc, ensure_ascii=False, indent=1))
     (carpeta / 'materialesAcusticos.datos.js').write_text(

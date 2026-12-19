@@ -22,6 +22,13 @@ console.log(`ζ: mayor error relativo ${peorZ.toExponential(2)} (${quien})`);
 console.log(`α estadística: mayor diferencia ${peorA.toExponential(2)}; α normal: ${peorA0.toExponential(2)}`);
 assert.ok(peorZ < 1e-5 && peorA < 1e-5 && peorA0 < 1e-5, 'el módulo JS no reproduce la referencia');
 
+// Dispersión frente a la tabla
+let peorS = 0;
+for (const m of DATOS.materiales) m.tercios.f_centro.forEach((f, i) => { peorS = Math.max(peorS, Math.abs(MA.dispersion(m.id, f) - m.tercios.dispersion[i])); });
+console.log(`dispersión: mayor diferencia ${peorS.toExponential(2)}`);
+assert.ok(peorS < 1e-4, 'la dispersión del módulo JS no reproduce la tabla');
+console.log('fase de melamina_50_jca:', MA.incertidumbreFase('melamina_50_jca'));
+
 // Pasividad en una rejilla densa y ángulos oblicuos
 let minRe = Infinity, maxR = 0;
 for (const m of DATOS.materiales) {

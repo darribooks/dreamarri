@@ -234,3 +234,13 @@ def octavas_desde_tercios(alfa_tercios, nominal):
     vecinos = {63: (50, 63, 80), 125: (100, 125, 160), 250: (200, 250, 315), 500: (400, 500, 630),
                1000: (800, 1000, 1250), 2000: (1600, 2000, 2500), 4000: (3150, 4000, 5000), 8000: (6300, 8000, 10000)}
     return {o: float(np.mean([alfa_tercios[idx[v]] for v in vecinos[o]])) for o in OCTAVAS}
+
+
+# ---------------------------------------------------------------- dispersión
+def dispersion(f, h, A=AIRE):
+    """Coeficiente de dispersión por la regla de BRAS: s = mín(0,99; máx(0,05; 0,5·√(h·f/c))).
+    Con h = 0 (superficie ideal) devuelve 0. c fijo en 343 m/s, como en BRAS."""
+    f = np.asarray(f, float)
+    if h <= 0:
+        return np.zeros_like(f)
+    return np.clip(0.5 * np.sqrt(h * f / 343.0), 0.05, 0.99)

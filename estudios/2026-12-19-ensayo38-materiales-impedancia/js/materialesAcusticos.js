@@ -13,6 +13,8 @@
 //   MA.alfaNormal(id, f), MA.alfaEstadistica(id, f)
 //   MA.tablaTercios(id)                                 // tabla precalculada 20 Hz – 20 kHz
 //   MA.alfaOctavas(id)                                  // α estadística por octava 63 Hz – 8 kHz
+//   MA.dispersion(id, f)                                // coeficiente de dispersión (regla de BRAS por profundidad)
+//   MA.incertidumbreFase(id)                            // clase de modelo y error de fase medido en tubo
 //
 // Un material es {construccion: {capas, fondo, paralelo}} o {ideal: 'rigido'|'absorbente'}; también
 // se aceptan construcciones propias con los mismos tipos de capa (ver CAPAS más abajo).
@@ -212,3 +214,16 @@ export function alfaEstadistica(id, f, A = AIRE) {                 // fórmula d
 export function tablaTercios(id) { return material(id).tercios; }
 export function alfaOctavas(id) { const o = material(id).octavas; return Object.fromEntries(o.f.map((f, i) => [f, o.alfa_est[i]])); }
 export function validacion(id) { return material(id).validacion; }
+
+// ------------------------------------------------------------ dispersión e incertidumbre
+// s = mín(0,99; máx(0,05; 0,5·√(h·f/343))), h = profundidad característica (m). h = 0 → 0.
+export function dispersion(id, f) {
+  const h = material(id).profundidad ?? 0;
+  if (h <= 0) return 0;
+  return Math.min(0.99, Math.max(0.05, 0.5 * Math.sqrt(h * f / 343)));
+}
+export const CLASES_FASE = DATOS.clases_fase;
+export function incertidumbreFase(id) {
+  const m = material(id), c = DATOS.clases_fase[m.clase_fase];
+  return { clase: m.clase_fase, grados: c.grados, texto: c.texto };
+}

@@ -1,0 +1,212 @@
+{
+ "fuente": "Gaborit, Jaouen, Dazel y Göransson, doi:10.5281/zenodo.3967083 (CC BY 4.0), dataset.zip original",
+ "huella": {
+  "md5": "a2706f38b7145dcd5b8ed168b935e1fc",
+  "sha256": "14cfd5ae8cba95aa1d23ba43ddb3d29292e3f03228e2b4d22dc65550d077fa3f",
+  "bytes": 39997490,
+  "md5_publicado_zenodo": "a2706f38b7145dcd5b8ed168b935e1fc",
+  "coincide": true
+ },
+ "coherencia_interna": {
+  "melamine1": {
+   "filas": 1130,
+   "f_min": 4.0,
+   "f_max": 4520.0,
+   "paso_hz": 4.0,
+   "R_frente_Zs": 3.510833468576701e-16,
+   "alfa_frente_R": 4.440892098500626e-16
+  },
+  "melamine2": {
+   "filas": 1130,
+   "f_min": 4.0,
+   "f_max": 4520.0,
+   "paso_hz": 4.0,
+   "R_frente_Zs": 4.742874840267547e-16,
+   "alfa_frente_R": 4.440892098500626e-16
+  },
+  "melamine3": {
+   "filas": 1130,
+   "f_min": 4.0,
+   "f_max": 4520.0,
+   "paso_hz": 4.0,
+   "R_frente_Zs": 3.510833468576701e-16,
+   "alfa_frente_R": 3.3306690738754696e-16
+  },
+  "glasswool1": {
+   "filas": 1130,
+   "f_min": 4.0,
+   "f_max": 4520.0,
+   "paso_hz": 4.0,
+   "R_frente_Zs": 2.7894008272968645e-16,
+   "alfa_frente_R": 4.440892098500626e-16
+  },
+  "glasswool2": {
+   "filas": 1130,
+   "f_min": 4.0,
+   "f_max": 4520.0,
+   "paso_hz": 4.0,
+   "R_frente_Zs": 4.440892098500626e-16,
+   "alfa_frente_R": 4.440892098500626e-16
+  }
+ },
+ "metadatos_comunes": {
+  "T": [
+   "23.0"
+  ],
+  "P": [
+   "100900.0"
+  ],
+  "humedad": [
+   "28.0"
+  ],
+  "corte_bajo": [
+   "200.0"
+  ],
+  "corte_alto": [
+   "4524.0"
+  ],
+  "plenum": [
+   "0.0"
+  ],
+  "radio": [
+   "0.02222"
+  ]
+ },
+ "espesor_yaml_igual_irk": {
+  "melamine1": true,
+  "melamine2": true,
+  "melamine3": true,
+  "glasswool1": true,
+  "glasswool2": true
+ },
+ "conversion_g2": {
+  "melamine1": {
+   "mismas_frecuencias": true,
+   "R_dif_max": 6.950574918553709e-09,
+   "R_conjugado": false,
+   "parametros_dif_rel_max": 0.0,
+   "espesor_g2_igual_a": "yaml"
+  },
+  "melamine2": {
+   "mismas_frecuencias": true,
+   "R_dif_max": 7.000390459907078e-09,
+   "R_conjugado": false,
+   "parametros_dif_rel_max": 0.0,
+   "espesor_g2_igual_a": "yaml"
+  },
+  "melamine3": {
+   "mismas_frecuencias": true,
+   "R_dif_max": 6.8610693072139074e-09,
+   "R_conjugado": false,
+   "parametros_dif_rel_max": 1.6731515007492355e-16,
+   "espesor_g2_igual_a": "yaml"
+  },
+  "glasswool1": {
+   "mismas_frecuencias": true,
+   "R_dif_max": 6.903306737968801e-09,
+   "R_conjugado": false,
+   "parametros_dif_rel_max": 1.7832272573774746e-16,
+   "espesor_g2_igual_a": "yaml"
+  },
+  "glasswool2": {
+   "mismas_frecuencias": true,
+   "R_dif_max": 6.920806022610051e-09,
+   "R_conjugado": false,
+   "parametros_dif_rel_max": 0.0,
+   "espesor_g2_igual_a": "yaml"
+  }
+ },
+ "repeticion_v1": {
+  "numeros_comparados": 196,
+  "dif_abs_max": 0.0,
+  "campos_distintos": [],
+  "convencion_original": "tal cual",
+  "identico": true,
+  "resumen_original": {
+   "A_jca_propio": 5.06,
+   "A2_jca_familia": 5.35,
+   "B_biblioteca_melamina": 24.12,
+   "C_miki_sigma": 7.78,
+   "D_jca_simple_sigma": 12.15,
+   "E_ajuste_a_alfa": 12.71,
+   "F_admitancia_real": 77.49
+  }
+ },
+ "media_autores_frente_media_probetas_dif_rel": {
+  "melamine": {
+   "sigma": 0.0029,
+   "phi": 0.0,
+   "alpha": 0.0032,
+   "Lambda": 0.0,
+   "Lambda_prime": 0.0,
+   "thickness": 0.0
+  },
+  "glasswool": {
+   "sigma": 0.0,
+   "phi": 0.0,
+   "alpha": 0.0,
+   "Lambda": 0.0,
+   "Lambda_prime": 0.0,
+   "thickness": 0.0104
+  }
+ },
+ "tramo_580_620": {
+  "melamine1": {
+   "fase_dentro": 0.66,
+   "fase_fuera": 0.61,
+   "vector_dentro": 0.011,
+   "vector_fuera": 0.0108,
+   "rugosidad_dentro": 0.00746,
+   "rugosidad_fuera": 0.00499
+  },
+  "melamine2": {
+   "fase_dentro": 1.67,
+   "fase_fuera": 1.69,
+   "vector_dentro": 0.0267,
+   "vector_fuera": 0.0264,
+   "rugosidad_dentro": 0.00643,
+   "rugosidad_fuera": 0.00424
+  },
+  "melamine3": {
+   "fase_dentro": 1.09,
+   "fase_fuera": 1.05,
+   "vector_dentro": 0.018,
+   "vector_fuera": 0.018,
+   "rugosidad_dentro": 0.0066,
+   "rugosidad_fuera": 0.00359
+  },
+  "glasswool1": {
+   "fase_dentro": 3.32,
+   "fase_fuera": 2.86,
+   "vector_dentro": 0.0385,
+   "vector_fuera": 0.0362,
+   "rugosidad_dentro": 0.0124,
+   "rugosidad_fuera": 0.00612
+  },
+  "glasswool2": {
+   "fase_dentro": 2.2,
+   "fase_fuera": 1.87,
+   "vector_dentro": 0.0276,
+   "vector_fuera": 0.0274,
+   "rugosidad_dentro": 0.01384,
+   "rugosidad_fuera": 0.0085
+  }
+ },
+ "banda_completa": {
+  "200_4000_Hz_sin_580_620": {
+   "A_jca_propio": 5.06,
+   "D_jca_simple_sigma": 12.15,
+   "F_admitancia_real": 77.49
+  },
+  "200_4000_Hz_con_580_620": {
+   "A_jca_propio": 5.02,
+   "D_jca_simple_sigma": 12.07,
+   "F_admitancia_real": 76.94
+  },
+  "200_4520_Hz_sin_580_620": {
+   "A_jca_propio": 5.75,
+   "D_jca_simple_sigma": 11.74,
+   "F_admitancia_real": 76.86
+  }
+ }
+}
