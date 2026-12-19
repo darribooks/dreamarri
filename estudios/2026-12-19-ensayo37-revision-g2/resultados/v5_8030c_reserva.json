@@ -1,0 +1,107 @@
+{
+ "frecuencias": [
+  200,
+  215,
+  250,
+  275,
+  315,
+  355,
+  400,
+  445,
+  500
+ ],
+ "entrenamiento": 323,
+ "reserva": 972,
+ "omni": {
+  "nivel_db": 3.128,
+  "fase_grados": 43.07,
+  "fase_por_frecuencia": [
+   28.31,
+   35.91,
+   33.62,
+   32.94,
+   43.63,
+   46.29,
+   47.46,
+   62.57,
+   56.92
+  ]
+ },
+ "solo_modulo_medido": {
+  "nivel_db": 0.0,
+  "fase_grados": 43.07,
+  "fase_por_frecuencia": [
+   28.31,
+   35.91,
+   33.62,
+   32.94,
+   43.63,
+   46.29,
+   47.46,
+   62.57,
+   56.92
+  ]
+ },
+ "orden2_complejo": {
+  "nivel_db": 0.571,
+  "fase_grados": 4.25,
+  "fase_por_frecuencia": [
+   2.95,
+   3.26,
+   3.26,
+   3.67,
+   4.45,
+   5.04,
+   5.72,
+   5.07,
+   4.79
+  ],
+  "coeficientes": 5
+ },
+ "orden2_complejo_reloj_corregido": {
+  "nivel_db": 0.57,
+  "fase_grados": 3.76,
+  "fase_por_frecuencia": [
+   2.63,
+   2.82,
+   2.66,
+   3.95,
+   3.63,
+   3.99,
+   5.99,
+   4.02,
+   4.2
+  ]
+ },
+ "orden3_complejo": {
+  "nivel_db": 0.464,
+  "fase_grados": 3.14,
+  "fase_por_frecuencia": [
+   1.36,
+   1.61,
+   2.68,
+   2.29,
+   3.95,
+   4.79,
+   4.02,
+   3.94,
+   3.61
+  ],
+  "coeficientes": 12
+ },
+ "orden3_complejo_reloj_corregido": {
+  "nivel_db": 0.458,
+  "fase_grados": 2.71,
+  "fase_por_frecuencia": [
+   1.13,
+   1.29,
+   2.22,
+   2.48,
+   3.12,
+   3.8,
+   4.51,
+   3.02,
+   2.78
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "filas": [
+  {
+   "estudio": "35",
+   "prueba": "Dispersión máx. a 6 celdas/λ, 7 → 25 puntos",
+   "unidad": "%",
+   "codex_antes": 3.13,
+   "codex_despues": 0.39,
+   "propio_antes": 3.128,
+   "propio_despues": 0.392,
+   "factor_codex": 8.0,
+   "factor_propio": 8.0,
+   "metodo": "mismo"
+  },
+  {
+   "estudio": "34–35",
+   "prueba": "Área de la caja girada 15–45°, escalones → proyección |n·e|",
+   "unidad": "% de error",
+   "codex_antes": 15.15,
+   "codex_despues": 0.95,
+   "propio_antes": 17.924,
+   "propio_despues": 1.249,
+   "factor_codex": 15.9,
+   "factor_propio": 14.4,
+   "metodo": "propio"
+  },
+  {
+   "estudio": "36",
+   "prueba": "Caja rígida 80–290 Hz, fase, 7 → 25 puntos",
+   "unidad": "°",
+   "codex_antes": 12.45,
+   "codex_despues": 0.41,
+   "propio_antes": 15.55,
+   "propio_despues": 0.58,
+   "factor_codex": 30.4,
+   "factor_propio": 26.8,
+   "metodo": "propio"
+  },
+  {
+   "estudio": "36",
+   "prueba": "Caja rígida 160–580 Hz, fase, 7 → 25 puntos",
+   "unidad": "°",
+   "codex_antes": 42.81,
+   "codex_despues": 6.68,
+   "propio_antes": 41.7,
+   "propio_despues": 6.45,
+   "factor_codex": 6.4,
+   "factor_propio": 6.5,
+   "metodo": "propio"
+  },
+  {
+   "estudio": "36",
+   "prueba": "Caja rígida 160–580 Hz, nivel, 7 → 25 puntos",
+   "unidad": "dB",
+   "codex_antes": 3.07,
+   "codex_despues": 0.84,
+   "propio_antes": 3.139,
+   "propio_despues": 0.738,
+   "factor_codex": 3.7,
+   "factor_propio": 4.3,
+   "metodo": "propio"
+  },
+  {
+   "estudio": "41",
+   "prueba": "Fase entre asientos, sala redondeada → paso por eje",
+   "unidad": "°",
+   "codex_antes": 22.68,
+   "codex_despues": 0.39,
+   "propio_antes": 27.57,
+   "propio_despues": 0.515,
+   "factor_codex": 58.2,
+   "factor_propio": 53.5,
+   "metodo": "propio"
+  },
+  {
+   "estudio": "40",
+   "prueba": "8030C fase en 972 direcciones reservadas, sin fase → orden 2",
+   "unidad": "°",
+   "codex_antes": 43.07,
+   "codex_despues": 4.25,
+   "propio_antes": 43.07,
+   "propio_despues": 4.25,
+   "factor_codex": 10.1,
+   "factor_propio": 10.1,
+   "metodo": "mismo"
+  },
+  {
+   "estudio": "37",
+   "prueba": "8030C nivel en 324 oblicuas, dos cortes → malla 10°",
+   "unidad": "dB",
+   "codex_antes": 0.86,
+   "codex_despues": 0.4,
+   "propio_antes": 0.568,
+   "propio_despues": 0.259,
+   "factor_codex": 2.1,
+   "factor_propio": 2.2,
+   "metodo": "propio"
+  }
+ ],
+ "otros": {
+  "mausoleo_T20_63Hz": {
+   "codex_13s": [
+    21.5,
+    22.35
+   ],
+   "propio_13s": [
+    21.5,
+    22.35
+   ],
+   "codex_10s": [
+    20.38,
+    20.79
+   ],
+   "propio_10s": [
+    20.38,
+    20.79
+   ],
+   "propio_13s_ruido_restado": [
+    20.78,
+    21.03
+   ],
+   "G2_codex": [
+    26.08,
+    25.1
+   ]
+  },
+  "caja_valles": [
+   {
+    "banda": [
+     80,
+     290
+    ],
+    "puntos": 7,
+    "valles": "13/15",
+    "falsos": 2
+   },
+   {
+    "banda": [
+     80,
+     290
+    ],
+    "puntos": 25,
+    "valles": "15/15",
+    "falsos": 0
+   },
+   {
+    "banda": [
+     160,
+     580
+    ],
+    "puntos": 7,
+    "valles": "20/38",
+    "falsos": 21
+   },
+   {
+    "banda": [
+     160,
+     580
+    ],
+    "puntos": 25,
+    "valles": "37/38",
+    "falsos": 2
+   }
+  ],
+  "paso_por_eje_oyente_sin_interpolar": {
+   "nivel_db": 1.455,
+   "fase_grados": 9.703,
+   "fase_entre_asientos_grados": 14.215
+  },
+  "g8030_orden2_reloj_corregido": 3.76,
+  "g8030_orden3_reloj_corregido": 2.71
+ }
+}
