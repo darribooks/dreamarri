@@ -71,6 +71,18 @@ def escribir(doc, ruta):
     L.append('- R0 = (ζ − 1)/(ζ + 1). α0 = 1 − |R0|². α est = absorción estadística (fórmula de Paris, 48 ángulos), '
              'con reacción extendida en las capas porosas y de aire no particionadas.')
     L.append(f'- Bandas: {doc["bandas"]}.\n')
+    L.append('## Incertidumbre de la fase por clase de modelo\n')
+    L.append('Error angular medio del factor de reflexión frente a medidas en tubo (200 Hz – 4 kHz, cinco probetas de '
+             'melamina y lana de vidrio; ensayo 39):\n')
+    L.append('| Clase | Qué es | Error de fase medido |')
+    L.append('|---|---|---:|')
+    for k, v in doc['clases_fase'].items():
+        L.append(f'| `{k}` | {v["texto"]} | ' + (f'{n(v["grados"], 1)}°' if v['grados'] is not None else 'sin medida') + ' |')
+    L.append(f'| — | admitancia real deducida de α (sin modelo de fase) | {n(doc["fase_sin_modelo_grados"], 1)}° |\n')
+    L.append('En superficies duras (|R| ≈ 1) un error de fase pesa poco en la presión reflejada; donde más importa es en '
+             'absorbentes y resonadores.\n')
+    L.append('## Dispersión\n')
+    L.append(f'{doc["dispersion"]}. Cada material indica su h y de qué superficie de BRAS sale o si es un valor asignado.\n')
     L.append('## Confianza\n')
     L.append('- **alta**: modelo físico con parámetros medidos publicados (JCA).')
     L.append('- **media**: modelo físico con parámetros de fabricante o de diseño, o con 1–2 parámetros ajustados con sentido físico.')
@@ -81,7 +93,8 @@ def escribir(doc, ruta):
              'da del orden de 0,1–0,2 menos en 250–1000 Hz. Es una diferencia conocida, no un error de la tabla.')
     L.append('- Ventanas, tabiques y paneles: lo que se transmite cuenta como absorbido, como en la medida.')
     L.append('- Butacas y público: superficies equivalentes para representar una zona, no paredes reales.')
-    L.append('- No incluye dispersión (coeficiente de scattering) ni transmisión entre salas como dato aparte.\n')
+    L.append('- La dispersión sigue la regla de BRAS por profundidad característica: es una estimación, no una medida del material.')
+    L.append('- No incluye la transmisión entre salas como dato aparte.\n')
 
     L.append('## Índice\n')
     L.append('| id | Material | Grupo | Uso | Confianza | α est 125 | 250 | 500 | 1k | 2k | 4k |')
@@ -97,6 +110,9 @@ def escribir(doc, ruta):
         for m in [x for x in doc['materiales'] if x['grupo'] == gk]:
             L.append(f'### `{m["id"]}` · {m["nombre"]}\n')
             L.append(f'Uso: {m["aplicacion"]}. Confianza: **{m["confianza"]}**.' + (f' {m["nota"]}' if m['nota'] else '') + '\n')
+            cf = doc['clases_fase'][m['clase_fase']]
+            L.append(f'Clase de fase: `{m["clase_fase"]}` (' + (f'≈ {n(cf["grados"], 1)}° medidos en tubo' if cf['grados'] is not None else 'sin medida')
+                     + f'). Profundidad característica: {n(m["profundidad"] * 1000, 0)} mm ({m["origen_profundidad"]}).\n')
             if m.get('ideal'):
                 L.append('Superficie ideal: ' + ('ζ → ∞, R = 1.' if m['ideal'] == 'rigido' else 'ζ = 1, R0 = 0.') + '\n')
             else:
@@ -127,11 +143,11 @@ def escribir(doc, ruta):
                 L.append('')
             t = m['tercios']
             L.append('<details><summary>Respuesta por tercio de octava</summary>\n')
-            L.append('| f (Hz) | Re ζ | Im ζ | \\|R0\\| | ∠R0 (°) | α0 | α est (banda) |')
-            L.append('|---:|---:|---:|---:|---:|---:|---:|')
+            L.append('| f (Hz) | Re ζ | Im ζ | \\|R0\\| | ∠R0 (°) | α0 | α est (banda) | s |')
+            L.append('|---:|---:|---:|---:|---:|---:|---:|---:|')
             for i, f in enumerate(t['f_nominal']):
                 L.append(f'| {str(f).replace(".", ",")} | {g(t["zeta_re"][i])} | {g(t["zeta_im"][i])} | {n(t["R0_modulo"][i], 4)} | '
-                         f'{n(t["R0_fase_grados"][i], 1)} | {n(t["alfa0"][i], 3)} | {n(t["alfa_est_banda"][i], 3)} |')
+                         f'{n(t["R0_fase_grados"][i], 1)} | {n(t["alfa0"][i], 3)} | {n(t["alfa_est_banda"][i], 3)} | {n(t["dispersion"][i], 2)} |')
             L.append('\n</details>\n')
     Path(ruta).write_text('\n'.join(L))
     return len(L)

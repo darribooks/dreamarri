@@ -1,9 +1,11 @@
 # Ensayo 38 · Biblioteca de materiales con impedancia compleja
 
-**Qué es.** Hay 55 materiales listos para el motor, cada uno con su impedancia de superficie compleja,
-su coeficiente de reflexión y su absorción normal y estadística, de 20 Hz a 20 kHz por tercios de octava:
+**Qué es.** Hay 57 materiales listos para el motor, cada uno con su impedancia de superficie compleja,
+su coeficiente de reflexión, su absorción normal y estadística y su dispersión, de 20 Hz a 20 kHz por tercios de
+octava. Versión 1.1.0: el [ensayo 39](../2026-12-19-ensayo39-fase-dispersion/) contrastó la fase con medidas de tubo,
+cambió la melamina y añadió la dispersión y la incertidumbre de fase de cada material.
 
-- **Acondicionamiento acústico (25):** lanas de roca y de vidrio, melamina, espumas, techos registrables,
+- **Acondicionamiento acústico (27):** lanas de roca y de vidrio, melamina, espumas, techos registrables,
   microperforados, placas perforadas, resonadores de membrana y trampas de graves.
 - **Construcción y acabados (24):** hormigón, bloque, ladrillo, enlucidos, mármol, linóleo, parqué, tarima
   sobre rastreles, tabique de placa de yeso, ventanas, cortinas y moquetas.
@@ -32,6 +34,8 @@ MA.reflexion('vidrio_ventana_4mm', 125, Math.PI/4); // R(f, θ) complejo, reacci
 MA.alfaEstadistica('placa_yeso_tabique', 2000);    // fórmula de Paris
 MA.tablaTercios('melamina_50_jca');                // tabla precalculada 20 Hz – 20 kHz
 MA.alfaOctavas('placa_yeso_tabique');              // 63 Hz – 8 kHz, para el trazador por bandas
+MA.dispersion('ladrillo_visto', 2000);             // coeficiente de dispersión (regla de BRAS)
+MA.incertidumbreFase('melamina_50_jca');           // {clase: 'jca_validado', grados: 5.35, …}
 ```
 
 Las funciones evalúan el modelo a cualquier frecuencia, así que sirven para ajustar los filtros de pared de la
@@ -70,9 +74,10 @@ un tabique de placa de yeso tendría α ≈ 0 en agudos frente al 0,07–0,09 me
 - **Pasividad:** Re ζ ≥ 0,0107 y |R| ≤ 1 en todos los materiales, de 10 Hz a 20 kHz y con incidencia oblicua.
   Miki y Delany–Bazley dejan de ser pasivos fuera de su intervalo de validez (capas finas con σ muy alta). Por
   eso las capas ajustadas usan JCA.
-- **Confianza de la fase:** alta en 8 materiales (JCA con parámetros medidos), media en 26 y baja en 21
-  (parámetros efectivos). La documentación de cada material lo indica. En los ajustados, lo que cae fuera
-  de 125 Hz – 4 kHz es extrapolación del modelo.
+- **Confianza de la fase:** alta en 6 materiales (4 con JCA contrastado en tubo y 2 de referencia), media en 30 y
+  baja en 21. Cada material lleva su clase de modelo con el error de fase medido en tubo en el ensayo 39: unos 5°
+  con JCA contrastado, 8° con Miki y σ, 13° ajustado a la absorción y hasta 24° con un JCA de literatura sin
+  contrastar. En los ajustados, lo que cae fuera de 125 Hz – 4 kHz es extrapolación del modelo.
 
 `resultados/MATERIALES.md` documenta cada material: construcción, parámetros, fuentes, contraste y tabla
 por tercio (Re ζ, Im ζ, |R0|, fase de R0, α0 y α estadística).
@@ -101,8 +106,13 @@ python generar_todo.py        # ajustes (si hay datos/alfa_publicada.json), tabl
 node js/prueba_materiales.mjs # el módulo JS frente a la referencia y comprobación de pasividad
 ```
 
+## Dispersión
+
+Desde la versión 1.1.0, cada material trae una profundidad característica h y su coeficiente de dispersión
+s(f) = mín(0,99; máx(0,05; 0,5·√(h·f/343))). Es la regla que siguen todas las superficies de BRAS (ensayo 39). La h
+sale del material análogo de BRAS o es un valor asignado y marcado como tal.
+
 ## Siguiente paso
 
-Subir la confianza de la fase con medidas independientes, como propone el mapa: tubo de impedancia (Gaborit et
-al., ya en G2), parámetros JCA publicados para más productos y factores de reflexión in situ. Falta también
-el coeficiente de dispersión, que esta biblioteca no trae.
+Medidas de fase para las construcciones de diseño (microperforados, perforados, membranas) y una medida con cámara
+de aire que separe reacción local y extendida.
