@@ -9,8 +9,9 @@ Cada material define:
   Esos valores son de terceros y no se publican en el repositorio: se leen de datos/alfa_publicada.json
   (o de la ruta de la variable DREAMARRI_ALFA) si existe. Sin ese archivo, los parámetros ajustados se
   toman de resultados/parametros_ajustados.json, que es un resultado propio. Confianza de la fase:
-    'alta'  — modelo físico con parámetros medidos publicados;
-    'media' — modelo físico con parámetros de fabricante o de diseño, o con un solo parámetro ajustado;
+    'alta'  — JCA con parámetros de la misma familia de material contrastados con R complejo medido en tubo;
+    'media' — modelo físico con parámetros de fabricante, de literatura sin contraste de fase o de diseño, o con un
+              solo parámetro ajustado con sentido físico;
     'baja'  — parámetros efectivos ajustados a α de sala reverberante: el módulo está contrastado,
               la fase es la del modelo elegido.
 """
@@ -31,6 +32,11 @@ FUENTES = {
                          'recopiladas por J. Schulz, jochenschulz.me.',
     'nrc761': 'Informe NRC IR-761 (National Research Council of Canada): fibra mineral M2, 44,2 kg/m³, '
               'resistividad 16 kPa·s/m² (citado en gearspace.com, hilo sobre resistividad al flujo).',
+    'gaborit2020': 'M. Gaborit, L. Jaouen, O. Dazel y P. Göransson, "Statistical characterisation and responses of '
+                   'acoustic screens and two-layers systems", Zenodo, doi:10.5281/zenodo.3967083 (CC BY 4.0): coeficiente de '
+                   'reflexión complejo en tubo y parámetros JCA caracterizados de melamina y lana de vidrio.',
+    'bras': 'L. Aspöck, F. Brinkmann, D. Ackermann, S. Weinzierl y M. Vorländer, BRAS – A Benchmark for Room Acoustical '
+            'Simulation, DepositOnce, doi:10.14279/depositonce-6726.3 (fichas de superficie: profundidad característica).',
     'everest': 'F. A. Everest y K. C. Pohlmann, Master Handbook of Acoustics, apéndice A "Selected absorption '
                'coefficients" (datos del Compendium of Materials for Noise Control, Mankovsky y Seikman).',
     'sengpiel': 'E. Sengpiel, tabla de coeficientes de absorción por material, sengpielaudio.com/calculator-RT60Coeff.htm.',
@@ -44,7 +50,13 @@ FUENTES = {
 S_ROCA_32, S_ROCA_40, S_ROCA_50, S_ROCA_60 = 9500, 10300, 13800, 14300
 S_VIDRIO_16 = 6900          # media entre 14 kg/m³ (5,8 k) y 18 kg/m³ (8,0 k) del mismo fabricante
 
-JCA_MELAMINA = dict(sigma=10500, phi=0.995, alfa_inf=1.0059, Lambda=240e-6, Lambda_p=470e-6)
+# Melamina: media de tres probetas caracterizadas y medidas en tubo (Gaborit et al.). Validada en el ensayo 39:
+# 5,35° de error angular medio de R dejando fuera cada probeta. La caracterización de Kino y Ueno (Ballesteros
+# et al.) se conserva como variante: frente a esas mismas probetas da 24° (ensayo 39).
+JCA_MELAMINA = dict(sigma=11367, phi=0.99, alfa_inf=1.0267, Lambda=91e-6, Lambda_p=155e-6)
+JCA_MELAMINA_KINO = dict(sigma=10500, phi=0.995, alfa_inf=1.0059, Lambda=240e-6, Lambda_p=470e-6)
+# Lana de vidrio densa (≈ 76 kPa·s/m², 49 mm): media de dos probetas de Gaborit et al., validada igual.
+JCA_VIDRIO_DENSA = dict(sigma=76100, phi=0.97, alfa_inf=1.5, Lambda=30e-6, Lambda_p=64e-6)
 JCA_VIDRIO_32 = dict(sigma=16800, phi=0.99, alfa_inf=1.01, Lambda=132e-6, Lambda_p=237e-6)
 JCA_ROCA_160 = dict(sigma=88400, phi=0.97, alfa_inf=1.01, Lambda=190e-6, Lambda_p=480e-6)
 
@@ -111,25 +123,32 @@ MATERIALES = [
          capas=[poroso(S_VIDRIO_16, 0.10)], fondo='rigido', confianza='media', fuentes=['fabricantes_sigma', 'miki1990', 'akustik_ua'],
          fuente_alfa='akustik_ua'),
     dict(id='lana_vidrio_32_25_jca', nombre='Lana de vidrio 32 kg/m³, 25 mm (JCA)', grupo='acustica', aplicacion='tratamiento',
-         capas=[jca(JCA_VIDRIO_32, 0.025)], fondo='rigido', confianza='alta', fuentes=['ballesteros2023', 'jca', 'akustik_ua'],
+         capas=[jca(JCA_VIDRIO_32, 0.025)], fondo='rigido', confianza='media', fuentes=['ballesteros2023', 'jca', 'akustik_ua'],
          fuente_alfa='akustik_ua',
-         nota='Contraste con lana de vidrio de 24 kg/m³ y 25 mm (densidad próxima, no idéntica).'),
+         nota='JCA de literatura sin contraste de fase propio. Contraste de absorción con lana de vidrio de 24 kg/m³ y 25 mm (densidad próxima, no idéntica).'),
     dict(id='lana_vidrio_32_50_jca', nombre='Lana de vidrio 32 kg/m³, 50 mm (JCA)', grupo='acustica', aplicacion='tratamiento',
-         capas=[jca(JCA_VIDRIO_32, 0.05)], fondo='rigido', confianza='alta', fuentes=['ballesteros2023', 'jca']),
+         capas=[jca(JCA_VIDRIO_32, 0.05)], fondo='rigido', confianza='media', fuentes=['ballesteros2023', 'jca']),
     dict(id='lana_vidrio_48_50', nombre='Panel de lana de vidrio 48 kg/m³, 50 mm (tipo Owens Corning 703)', grupo='acustica',
          aplicacion='tratamiento', capas=[poroso(16000, 0.0508)], fondo='rigido',
          confianza='media', fuentes=['nrc761', 'miki1990', 'sengpiel'],
          fuente_alfa='sengpiel',
          nota='σ = 16 kPa·s/m² de una fibra mineral de 44 kg/m³ (densidad próxima al 703, 48 kg/m³). Predicción, sin ajuste.'),
     dict(id='lana_roca_160_40_jca', nombre='Panel rígido de lana de roca 160 kg/m³, 39 mm (JCA)', grupo='acustica',
-         aplicacion='tratamiento', capas=[jca(JCA_ROCA_160, 0.039)], fondo='rigido', confianza='alta',
+         aplicacion='tratamiento', capas=[jca(JCA_ROCA_160, 0.039)], fondo='rigido', confianza='media',
          fuentes=['ballesteros2023', 'jca']),
     dict(id='melamina_25_jca', nombre='Espuma de melamina 25 mm (JCA)', grupo='acustica', aplicacion='tratamiento',
-         capas=[jca(JCA_MELAMINA, 0.025)], fondo='rigido', confianza='alta', fuentes=['ballesteros2023', 'jca']),
+         capas=[jca(JCA_MELAMINA, 0.025)], fondo='rigido', confianza='alta', fuentes=['gaborit2020', 'jca']),
     dict(id='melamina_50_jca', nombre='Espuma de melamina 50 mm (JCA)', grupo='acustica', aplicacion='tratamiento',
-         capas=[jca(JCA_MELAMINA, 0.05)], fondo='rigido', confianza='alta', fuentes=['ballesteros2023', 'jca']),
+         capas=[jca(JCA_MELAMINA, 0.05)], fondo='rigido', confianza='alta', fuentes=['gaborit2020', 'jca']),
     dict(id='melamina_100_jca', nombre='Espuma de melamina 100 mm (JCA)', grupo='acustica', aplicacion='tratamiento',
-         capas=[jca(JCA_MELAMINA, 0.10)], fondo='rigido', confianza='alta', fuentes=['ballesteros2023', 'jca']),
+         capas=[jca(JCA_MELAMINA, 0.10)], fondo='rigido', confianza='alta', fuentes=['gaborit2020', 'jca']),
+    dict(id='melamina_50_jca_kino', nombre='Espuma de melamina 50 mm (JCA, caracterización de Kino y Ueno)', grupo='acustica',
+         aplicacion='tratamiento', capas=[jca(JCA_MELAMINA_KINO, 0.05)], fondo='rigido', confianza='media',
+         fuentes=['ballesteros2023', 'jca'],
+         nota='Variante: frente a las probetas de melamina medidas en tubo da 24° de error de fase (ensayo 39). Las melaminas varían entre fabricantes.'),
+    dict(id='lana_vidrio_densa_49_jca', nombre='Lana de vidrio densa (≈ 76 kPa·s/m²), 49 mm (JCA medida)', grupo='acustica',
+         aplicacion='tratamiento', capas=[jca(JCA_VIDRIO_DENSA, 0.0494)], fondo='rigido', confianza='alta',
+         fuentes=['gaborit2020', 'jca']),
     dict(id='espuma_pu_25', nombre='Espuma de poliuretano 25 mm (1")', grupo='acustica', aplicacion='tratamiento',
          capas=[{'tipo': 'poroso_jca_simple', 'espesor': 0.0254, 'sigma': '$sigma'}], fondo='rigido',
          ajuste={'sigma': [2e3, 2e5, 1.5e4]}, confianza='baja', fuentes=['sengpiel', 'miki1990'],
@@ -300,3 +319,75 @@ MATERIALES = [
 for _m in MATERIALES:
     if _m['id'] in ALFA_PUBLICADA:
         _m['alfa_publicada'] = ALFA_PUBLICADA[_m['id']]
+
+
+# ----------------------------------------------------------------- dispersión
+# Profundidad característica h (m) para el coeficiente de dispersión de BRAS, s = mín(0,99; máx(0,05; 0,5·√(h·f/c)))
+# (regla deducida de todas sus fichas en el ensayo 39, error ≤ 0,0035). Origen: el material análogo de BRAS o,
+# donde BRAS no tiene análogo, un valor asignado y marcado como tal. Las superficies ideales no dispersan.
+_B = 'BRAS: '
+PROFUNDIDAD = {
+    'rigido_ideal': (0.0, 'ideal'), 'absorbente_ideal': (0.0, 'ideal'),
+    'lana_roca_40_50': (0.001, _B + 'mat_CR1_absorber'), 'lana_roca_40_100': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_roca_60_50': (0.001, _B + 'mat_CR1_absorber'), 'lana_roca_40_50_camara100': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_roca_32_100_camara200': (0.001, _B + 'mat_CR1_absorber'), 'trampa_graves_roca_200_camara100': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_vidrio_16_75': (0.001, _B + 'mat_CR1_absorber'), 'lana_vidrio_16_100': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_vidrio_32_25_jca': (0.001, _B + 'mat_CR1_absorber'), 'lana_vidrio_32_50_jca': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_vidrio_48_50': (0.001, _B + 'mat_CR1_absorber'), 'lana_roca_160_40_jca': (0.001, _B + 'mat_CR1_absorber'),
+    'melamina_25_jca': (0.001, _B + 'mat_CR1_absorber'), 'melamina_50_jca': (0.001, _B + 'mat_CR1_absorber'),
+    'melamina_100_jca': (0.001, _B + 'mat_CR1_absorber'), 'melamina_50_jca_kino': (0.001, _B + 'mat_CR1_absorber'),
+    'lana_vidrio_densa_49_jca': (0.001, _B + 'mat_CR1_absorber'),
+    'espuma_pu_25': (0.001, _B + 'mat_CR1_absorber'), 'espuma_pu_13': (0.001, _B + 'mat_CR1_absorber'),
+    'techo_fibra_mineral_plenum': (0.02, _B + 'mat_CR3_ceiling'), 'placa_acustica_19_pegada': (0.005, _B + 'mat_RockFonSonarG'),
+    'microperforado_05_1pc_c50': (0.001, _B + 'mat_CR3_stagePanels'), 'microperforado_05_1pc_c100': (0.001, _B + 'mat_CR3_stagePanels'),
+    'yeso_perforado_8_15pc': (0.002, _B + 'mat_CR4_whitePanels'), 'madera_perforada_16_6pc': (0.002, _B + 'mat_MDF12mm_plane'),
+    'resonador_membrana_4mm_c100': (0.002, _B + 'mat_MDF12mm_plane'), 'contrachapado_3mm_c75_lana': (0.002, _B + 'mat_MDF12mm_plane'),
+    'cortina_pesada_plisada': (0.05, 'asignada: pliegues de unos 5 cm'), 'cortina_media_plisada': (0.05, 'asignada: pliegues de unos 5 cm'),
+    'cortina_ligera_lisa': (0.005, 'asignada: tela lisa'),
+    'moqueta_gruesa_hormigon': (0.007, _B + 'mat_CR3_floor'), 'moqueta_sobre_fieltro': (0.007, _B + 'mat_CR3_floor'),
+    'moqueta_fina': (0.003, _B + 'mat_CR2_floor'),
+    'hormigon_liso': (0.004, _B + 'mat_CR4_concrete'), 'hormigon_rugoso': (0.005, _B + 'mat_CR2_concrete'),
+    'bloque_hormigon_visto': (0.01, 'asignada: juntas y poros del bloque'), 'bloque_hormigon_pintado': (0.01, 'asignada: juntas del bloque'),
+    'ladrillo_visto': (0.03, _B + 'mat_CR4_brickwall'), 'ladrillo_pintado': (0.03, _B + 'mat_CR4_brickwall'),
+    'enlucido_yeso_liso': (0.006, _B + 'mat_CR2_plaster'), 'enlucido_rugoso': (0.05, _B + 'mat_CR3_structuredPlaster'),
+    'marmol_baldosa': (0.01, _B + 'mat_Tiles'), 'linoleo_vinilo': (0.005, _B + 'mat_CR4_linoleum'),
+    'parquet_pegado': (0.005, _B + 'mat_CR4_parquet'), 'agua_hielo': (0.001, 'asignada: superficie lisa'),
+    'placa_yeso_tabique': (0.002, _B + 'mat_CR4_whitePanels'), 'contrachapado_rastreles': (0.03, _B + 'mat_CR4_woodPanels'),
+    'suelo_madera_rastreles': (0.005, _B + 'mat_CR4_parquet'),
+    'vidrio_ventana_4mm': (0.002, _B + 'mat_CR4_windows'), 'vidrio_grueso_6mm': (0.002, _B + 'mat_CR4_windows'),
+    'doble_acristalamiento': (0.002, _B + 'mat_CR4_windows'),
+    'butacas_tapizadas_ocupadas': (0.5, _B + 'mat_CR4_seating'), 'butacas_tapizadas_vacias': (0.5, _B + 'mat_CR4_seating'),
+    'butacas_madera_vacias': (0.5, _B + 'mat_CR4_seating'), 'bancos_madera_ocupados': (0.5, _B + 'mat_CR4_seating'),
+}
+
+# ----------------------------------------------------------------- incertidumbre de la fase
+# Error angular medio de R en tubo (200 Hz – 4 kHz, cinco probetas de Gaborit et al.) para cada clase de modelo,
+# medido en el ensayo 39 (resultados/v1_fase_tubo.json de ese estudio).
+CLASES_FASE = {
+    'referencia': dict(grados=0.0, texto='superficie ideal'),
+    'jca_validado': dict(grados=5.35, texto='JCA con parámetros de la misma familia contrastados en tubo'),
+    'sigma_miki': dict(grados=7.78, texto='Miki con la resistividad del material'),
+    'ajustado': dict(grados=12.71, texto='capa porosa ajustada solo a la absorción'),
+    'jca_literatura': dict(grados=24.12, texto='JCA de otra caracterización publicada, sin contraste de fase propio '
+                                               '(peor caso medido: melamina de Kino y Ueno frente a las probetas de Gaborit)'),
+    'diseno': dict(grados=None, texto='construcción resonante de diseño (Maa, masa y cámara): sin medida de fase propia'),
+}
+CLASE_FASE_SIN_FASE = 77.49   # admitancia real deducida de α, como hace G2 hoy en superficies sin parámetros
+
+
+def clase_fase(m):
+    if m.get('ideal'):
+        return 'referencia'
+    tipos = {c['tipo'] for c in m.get('capas', [])}
+    if 'poroso_jca' in tipos:
+        return 'jca_validado' if 'gaborit2020' in m.get('fuentes', []) else 'jca_literatura'
+    if 'ajuste' in m:
+        return 'ajustado'
+    if tipos & {'perforado', 'lamina', 'tela'}:
+        return 'diseno'
+    return 'sigma_miki'
+
+
+for _m in MATERIALES:
+    _m['profundidad'], _m['origen_profundidad'] = PROFUNDIDAD[_m['id']]
+    _m['clase_fase'] = clase_fase(_m)

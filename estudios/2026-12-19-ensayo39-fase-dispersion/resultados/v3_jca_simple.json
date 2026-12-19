@@ -1,0 +1,29 @@
+{
+ "actual": {
+  "melamina": 16.52,
+  "lana": 5.6
+ },
+ "elegido_con_melamina": {
+  "c": 1.4,
+  "r": 1.5,
+  "phi": 0.99,
+  "error_en_su_familia": 3.95,
+  "error_en_lana": 8.25,
+  "error_actual_en_lana": 5.6
+ },
+ "elegido_con_lana": {
+  "c": 2.0,
+  "r": 3.0,
+  "phi": 0.95,
+  "error_en_su_familia": 3.33,
+  "error_en_melamina": 12.03,
+  "error_actual_en_melamina": 16.52
+ },
+ "mejor_conjunto": {
+  "c": 1.4,
+  "r": 1.5,
+  "phi": 0.95,
+  "melamina": 4.88,
+  "lana": 6.91
+ }
+}

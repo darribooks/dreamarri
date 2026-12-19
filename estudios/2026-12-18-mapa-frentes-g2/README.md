@@ -156,6 +156,7 @@ Orden propuesto por Darri. Para cada una: punto de partida y frente abierto.
 - Con fase nula el error de un rebote es de 1,831 dB; con JCA baja a 0,183 dB, usando parámetros de otras probetas de la misma familia.
 - Una tabla de absorción por octavas deja la fase indeterminada, porque muchos coeficientes complejos comparten el mismo módulo.
 - La frontera genérica (`phaseBoundary`) adopta una rama real cuando solo hay absorción.
+- [Ensayo 39](../2026-12-19-ensayo39-fase-dispersion/): error de fase medido en tubo por clase de modelo: 5° con JCA de la misma familia, 8° con Miki y σ, 13° ajustado a la absorción, 24° con JCA de otra caracterización y 77° sin modelo de fase.
 - [Ensayo 38](../2026-12-19-ensayo38-materiales-impedancia/): biblioteca de 55 materiales con impedancia compleja pasiva por capas (Miki, JCA, cámaras, láminas, perforados), módulo JS para el motor. La fase es de confianza alta en 8 materiales y baja en 21, ajustados a la absorción publicada.
 
 **Frentes abiertos:**
@@ -167,7 +168,7 @@ Orden propuesto por Darri. Para cada una: punto de partida y frente abierto.
 
 **Mediciones independientes candidatas:**
 
-- BRAS: factores de reflexión in situ por la técnica de sustracción de Mommertz y tubo ISO 10534‑2 para los materiales de RS1–RS7. **Hay que comprobar si los archivos de superficie conservan la fase o solo el módulo.**
+- BRAS: factores de reflexión in situ por la técnica de sustracción de Mommertz y tubo ISO 10534‑2 para los materiales de RS1–RS7. [Ensayo 39](../2026-12-19-ensayo39-fase-dispersion/): los archivos de superficie solo conservan el módulo (absorción y dispersión). La impedancia sin procesar hay que pedírsela a los autores.
 - Gaborit et al. (Zenodo 3967083): ya se usa para incidencia normal.
 - Bases de parámetros JCA publicadas (APMR, Matelys) para obtener la fase desde los parámetros físicos y no desde α.
 - Medidas p‑u in situ (Müller‑Trapet et al., JASA 2013, citada por BRAS) para el ángulo y el montaje.
