@@ -1,0 +1,71 @@
+{
+ "celda_m": 0.125,
+ "fuente": [
+  6,
+  9,
+  4
+ ],
+ "receptores": [
+  [
+   30,
+   22,
+   15
+  ],
+  [
+   17,
+   5,
+   11
+  ],
+  [
+   35,
+   27,
+   2
+  ]
+ ],
+ "casos": [
+  {
+   "banda_hz": [
+    80,
+    290
+   ],
+   "puntos": 7,
+   "error_nivel_db": 1.213,
+   "error_fase_grados": 15.55,
+   "valles": "13/15",
+   "falsos": 2
+  },
+  {
+   "banda_hz": [
+    80,
+    290
+   ],
+   "puntos": 25,
+   "error_nivel_db": 0.067,
+   "error_fase_grados": 0.58,
+   "valles": "15/15",
+   "falsos": 0
+  },
+  {
+   "banda_hz": [
+    160,
+    580
+   ],
+   "puntos": 7,
+   "error_nivel_db": 3.139,
+   "error_fase_grados": 41.7,
+   "valles": "20/38",
+   "falsos": 21
+  },
+  {
+   "banda_hz": [
+    160,
+    580
+   ],
+   "puntos": 25,
+   "error_nivel_db": 0.738,
+   "error_fase_grados": 6.45,
+   "valles": "37/38",
+   "falsos": 2
+  }
+ ]
+}

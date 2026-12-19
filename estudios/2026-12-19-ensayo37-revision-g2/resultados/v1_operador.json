@@ -1,0 +1,162 @@
+{
+ "dispersion": [
+  {
+   "orden": 2,
+   "ppw": 4,
+   "media": 2.9043,
+   "max": 7.2589,
+   "eje": 7.2589,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 5,
+   "media": 1.8214,
+   "max": 4.5555,
+   "eje": 4.5555,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 6,
+   "media": 1.2507,
+   "max": 3.1284,
+   "eje": 3.1284,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 8,
+   "media": 0.6957,
+   "max": 1.7397,
+   "eje": 1.7397,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 10,
+   "media": 0.4429,
+   "max": 1.1074,
+   "eje": 1.1074,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 16,
+   "media": 0.172,
+   "max": 0.43,
+   "eje": 0.43,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 2,
+   "ppw": 32,
+   "media": 0.0429,
+   "max": 0.1072,
+   "eje": 0.1072,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 4,
+   "media": 0.6569,
+   "max": 1.8943,
+   "eje": 1.8943,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 5,
+   "media": 0.2746,
+   "max": 0.7991,
+   "eje": 0.7991,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 6,
+   "media": 0.134,
+   "max": 0.3919,
+   "eje": 0.3919,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 8,
+   "media": 0.0429,
+   "max": 0.1262,
+   "eje": 0.1262,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 10,
+   "media": 0.0177,
+   "max": 0.0521,
+   "eje": 0.0521,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 16,
+   "media": 0.0027,
+   "max": 0.008,
+   "eje": 0.008,
+   "diagonal": 0.0
+  },
+  {
+   "orden": 4,
+   "ppw": 32,
+   "media": 0.0002,
+   "max": 0.0005,
+   "eje": 0.0005,
+   "diagonal": 0.0
+  }
+ ],
+ "pendientes": {
+  "2": 2.00403175401905,
+  "4": 4.0
+ },
+ "max_simbolo": {
+  "2": 12.0,
+  "4": 12.0
+ },
+ "estabilidad": [
+  {
+   "caso": 0,
+   "celdas_aire": 1680,
+   "identidad_error": 4.440892098500626e-16,
+   "simetria_error": 0.0,
+   "lam2L_min": 0.0,
+   "lam2L_max": 3.927972,
+   "no_conmutan": false
+  },
+  {
+   "caso": 1,
+   "celdas_aire": 1632,
+   "identidad_error": 4.440892098500626e-16,
+   "simetria_error": 0.0,
+   "lam2L_min": 0.0,
+   "lam2L_max": 3.909283,
+   "no_conmutan": true
+  },
+  {
+   "caso": 2,
+   "celdas_aire": 1596,
+   "identidad_error": 4.440892098500626e-16,
+   "simetria_error": 0.0,
+   "lam2L_min": -0.0,
+   "lam2L_max": 3.890063,
+   "no_conmutan": true
+  },
+  {
+   "caso": 3,
+   "celdas_aire": 1573,
+   "identidad_error": 4.440892098500626e-16,
+   "simetria_error": 0.0,
+   "lam2L_min": 0.0,
+   "lam2L_max": 3.867599,
+   "no_conmutan": true
+  }
+ ]
+}

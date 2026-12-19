@@ -1,0 +1,179 @@
+{
+ "banda_hz": [
+  80,
+  290
+ ],
+ "operador": "25 puntos",
+ "casos": [
+  {
+   "caja_m": [
+    5.03,
+    4.02,
+    2.51
+   ],
+   "celdas": [
+    40,
+    32,
+    20
+   ],
+   "caja_redondeada_m": [
+    5.0,
+    4.0,
+    2.5
+   ],
+   "redondeada": {
+    "nivel_db": 1.32,
+    "fase_grados": 16.96,
+    "fase_entre_asientos_grados": 11.6
+   },
+   "redondeada_oyente_sin_interpolar": {
+    "nivel_db": 2.192,
+    "fase_grados": 22.95,
+    "fase_entre_asientos_grados": 14.93
+   },
+   "por_eje": {
+    "nivel_db": 0.059,
+    "fase_grados": 0.4,
+    "fase_entre_asientos_grados": 0.52
+   },
+   "por_eje_oyente_sin_interpolar": {
+    "nivel_db": 1.378,
+    "fase_grados": 8.76,
+    "fase_entre_asientos_grados": 9.54
+   }
+  },
+  {
+   "caja_m": [
+    4.37,
+    3.61,
+    2.77
+   ],
+   "celdas": [
+    35,
+    29,
+    22
+   ],
+   "caja_redondeada_m": [
+    4.375,
+    3.625,
+    2.75
+   ],
+   "redondeada": {
+    "nivel_db": 1.731,
+    "fase_grados": 12.02,
+    "fase_entre_asientos_grados": 18.04
+   },
+   "redondeada_oyente_sin_interpolar": {
+    "nivel_db": 1.911,
+    "fase_grados": 16.72,
+    "fase_entre_asientos_grados": 29.09
+   },
+   "por_eje": {
+    "nivel_db": 0.046,
+    "fase_grados": 0.46,
+    "fase_entre_asientos_grados": 0.58
+   },
+   "por_eje_oyente_sin_interpolar": {
+    "nivel_db": 1.182,
+    "fase_grados": 7.78,
+    "fase_entre_asientos_grados": 13.47
+   }
+  },
+  {
+   "caja_m": [
+    6.21,
+    4.83,
+    3.05
+   ],
+   "celdas": [
+    50,
+    39,
+    24
+   ],
+   "caja_redondeada_m": [
+    6.25,
+    4.875,
+    3.0
+   ],
+   "redondeada": {
+    "nivel_db": 3.428,
+    "fase_grados": 27.16,
+    "fase_entre_asientos_grados": 33.53
+   },
+   "redondeada_oyente_sin_interpolar": {
+    "nivel_db": 3.725,
+    "fase_grados": 27.58,
+    "fase_entre_asientos_grados": 35.46
+   },
+   "por_eje": {
+    "nivel_db": 0.033,
+    "fase_grados": 0.24,
+    "fase_entre_asientos_grados": 0.41
+   },
+   "por_eje_oyente_sin_interpolar": {
+    "nivel_db": 1.702,
+    "fase_grados": 11.78,
+    "fase_entre_asientos_grados": 16.34
+   }
+  },
+  {
+   "caja_m": [
+    3.94,
+    2.89,
+    2.43
+   ],
+   "celdas": [
+    32,
+    23,
+    19
+   ],
+   "caja_redondeada_m": [
+    4.0,
+    2.875,
+    2.375
+   ],
+   "redondeada": {
+    "nivel_db": 4.181,
+    "fase_grados": 41.55,
+    "fase_entre_asientos_grados": 47.11
+   },
+   "redondeada_oyente_sin_interpolar": {
+    "nivel_db": 4.314,
+    "fase_grados": 44.93,
+    "fase_entre_asientos_grados": 41.91
+   },
+   "por_eje": {
+    "nivel_db": 0.062,
+    "fase_grados": 0.62,
+    "fase_entre_asientos_grados": 0.55
+   },
+   "por_eje_oyente_sin_interpolar": {
+    "nivel_db": 1.557,
+    "fase_grados": 10.49,
+    "fase_entre_asientos_grados": 17.51
+   }
+  }
+ ],
+ "media": {
+  "redondeada": {
+   "nivel_db": 2.665,
+   "fase_grados": 24.422,
+   "fase_entre_asientos_grados": 27.57
+  },
+  "por_eje": {
+   "nivel_db": 0.05,
+   "fase_grados": 0.43,
+   "fase_entre_asientos_grados": 0.515
+  },
+  "redondeada_oyente_sin_interpolar": {
+   "nivel_db": 3.035,
+   "fase_grados": 28.045,
+   "fase_entre_asientos_grados": 30.347
+  },
+  "por_eje_oyente_sin_interpolar": {
+   "nivel_db": 1.455,
+   "fase_grados": 9.703,
+   "fase_entre_asientos_grados": 14.215
+  }
+ }
+}

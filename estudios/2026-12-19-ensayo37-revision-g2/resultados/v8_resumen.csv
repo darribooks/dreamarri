@@ -1,0 +1,9 @@
+estudio,prueba,unidad,codex_antes,codex_despues,propio_antes,propio_despues,factor_codex,factor_propio,metodo
+35,"Dispersión máx. a 6 celdas/λ, 7 → 25 puntos",%,3.13,0.39,3.128,0.392,8.0,8.0,mismo
+34–35,"Área de la caja girada 15–45°, escalones → proyección |n·e|",% de error,15.15,0.95,17.924,1.249,15.9,14.4,propio
+36,"Caja rígida 80–290 Hz, fase, 7 → 25 puntos",°,12.45,0.41,15.55,0.58,30.4,26.8,propio
+36,"Caja rígida 160–580 Hz, fase, 7 → 25 puntos",°,42.81,6.68,41.7,6.45,6.4,6.5,propio
+36,"Caja rígida 160–580 Hz, nivel, 7 → 25 puntos",dB,3.07,0.84,3.139,0.738,3.7,4.3,propio
+41,"Fase entre asientos, sala redondeada → paso por eje",°,22.68,0.39,27.57,0.515,58.2,53.5,propio
+40,"8030C fase en 972 direcciones reservadas, sin fase → orden 2",°,43.07,4.25,43.07,4.25,10.1,10.1,mismo
+37,"8030C nivel en 324 oblicuas, dos cortes → malla 10°",dB,0.86,0.4,0.568,0.259,2.1,2.2,propio

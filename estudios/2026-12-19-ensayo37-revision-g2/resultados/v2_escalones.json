@@ -1,0 +1,65 @@
+{
+ "celda_m": 0.1075,
+ "real": {
+  "volumen": 50.0,
+  "area": 85.0
+ },
+ "casos": [
+  {
+   "giro": 0,
+   "malla_desplazada_media_celda": false,
+   "volumen_m3": 49.69,
+   "area_m2": 84.85,
+   "area_ponderada_m2": 83.14
+  },
+  {
+   "giro": 15,
+   "malla_desplazada_media_celda": false,
+   "volumen_m3": 49.46,
+   "area_m2": 94.23,
+   "area_ponderada_m2": 83.56
+  },
+  {
+   "giro": 30,
+   "malla_desplazada_media_celda": false,
+   "volumen_m3": 49.46,
+   "area_m2": 100.61,
+   "area_ponderada_m2": 83.44
+  },
+  {
+   "giro": 45,
+   "malla_desplazada_media_celda": false,
+   "volumen_m3": 49.23,
+   "area_m2": 102.55,
+   "area_ponderada_m2": 84.18
+  },
+  {
+   "giro": 0,
+   "malla_desplazada_media_celda": true,
+   "volumen_m3": 52.12,
+   "area_m2": 87.0,
+   "area_ponderada_m2": 85.89
+  },
+  {
+   "giro": 15,
+   "malla_desplazada_media_celda": true,
+   "volumen_m3": 51.64,
+   "area_m2": 96.61,
+   "area_ponderada_m2": 85.55
+  },
+  {
+   "giro": 30,
+   "malla_desplazada_media_celda": true,
+   "volumen_m3": 51.64,
+   "area_m2": 103.27,
+   "area_ponderada_m2": 85.6
+  },
+  {
+   "giro": 45,
+   "malla_desplazada_media_celda": true,
+   "volumen_m3": 51.34,
+   "area_m2": 104.14,
+   "area_ponderada_m2": 83.6
+  }
+ ]
+}
