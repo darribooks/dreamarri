@@ -156,6 +156,7 @@ Orden propuesto por Darri. Para cada una: punto de partida y frente abierto.
 - Con fase nula el error de un rebote es de 1,831 dB; con JCA baja a 0,183 dB, usando parámetros de otras probetas de la misma familia.
 - Una tabla de absorción por octavas deja la fase indeterminada, porque muchos coeficientes complejos comparten el mismo módulo.
 - La frontera genérica (`phaseBoundary`) adopta una rama real cuando solo hay absorción.
+- [Ensayo 38](../2026-12-19-ensayo38-materiales-impedancia/): biblioteca de 55 materiales con impedancia compleja pasiva por capas (Miki, JCA, cámaras, láminas, perforados), módulo JS para el motor. La fase es de confianza alta en 8 materiales y baja en 21, ajustados a la absorción publicada.
 
 **Frentes abiertos:**
 

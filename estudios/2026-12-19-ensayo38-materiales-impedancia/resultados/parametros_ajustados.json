@@ -1,0 +1,326 @@
+{
+ "lana_vidrio_16_75": {
+  "prediccion": true,
+  "parametros": {},
+  "error_medio": 0.1109,
+  "error_max": 0.2109
+ },
+ "lana_vidrio_16_100": {
+  "prediccion": true,
+  "parametros": {},
+  "error_medio": 0.1016,
+  "error_max": 0.2341
+ },
+ "lana_vidrio_32_25_jca": {
+  "prediccion": true,
+  "parametros": {},
+  "error_medio": 0.1222,
+  "error_max": 0.1985
+ },
+ "lana_vidrio_48_50": {
+  "prediccion": true,
+  "parametros": {},
+  "error_medio": 0.1768,
+  "error_max": 0.4571
+ },
+ "espuma_pu_25": {
+  "parametros": {
+   "sigma": 89758.61885373217
+  },
+  "error_medio": 0.10755758938271949,
+  "error_max": 0.2639247387399929,
+  "en_limite": []
+ },
+ "espuma_pu_13": {
+  "parametros": {
+   "sigma": 175065.0745498131
+  },
+  "error_medio": 0.07341609296081818,
+  "error_max": 0.1434182597736522,
+  "en_limite": []
+ },
+ "techo_fibra_mineral_plenum": {
+  "parametros": {
+   "sigma": 77395.59854819656
+  },
+  "error_medio": 0.10176296978833747,
+  "error_max": 0.1886414656766111,
+  "en_limite": []
+ },
+ "placa_acustica_19_pegada": {
+  "parametros": {
+   "sigma": 234976.39162025796
+  },
+  "error_medio": 0.1291251482171807,
+  "error_max": 0.3272983331560243,
+  "en_limite": []
+ },
+ "contrachapado_3mm_c75_lana": {
+  "parametros": {
+   "r": 4.396554804187736,
+   "sigma_s": 39336703.29605396,
+   "phi_s": 0.18640939912733645
+  },
+  "error_medio": 0.05137884389963306,
+  "error_max": 0.14445553607498574,
+  "en_limite": []
+ },
+ "cortina_pesada_plisada": {
+  "parametros": {
+   "R": 562.3411694761126
+  },
+  "error_medio": 0.05250601029207266,
+  "error_max": 0.09757582854550595,
+  "en_limite": []
+ },
+ "cortina_media_plisada": {
+  "parametros": {
+   "R": 453.3339781885004
+  },
+  "error_medio": 0.04566459371603623,
+  "error_max": 0.1006696479036755,
+  "en_limite": []
+ },
+ "cortina_ligera_lisa": {
+  "parametros": {
+   "R": 98.42405081302982,
+   "d": 0.031853529494178176
+  },
+  "error_medio": 0.04130540886379008,
+  "error_max": 0.07635353132197692,
+  "en_limite": []
+ },
+ "moqueta_gruesa_hormigon": {
+  "parametros": {
+   "sigma": 26415.169101335872
+  },
+  "error_medio": 0.035101717741893766,
+  "error_max": 0.10701165904608584,
+  "en_limite": []
+ },
+ "moqueta_sobre_fieltro": {
+  "parametros": {
+   "d": 0.02180234103069644,
+   "sigma": 205010.9637160485
+  },
+  "error_medio": 0.05047057003010615,
+  "error_max": 0.08940853964924289,
+  "en_limite": []
+ },
+ "moqueta_fina": {
+  "parametros": {
+   "sigma": 674845.4929419779
+  },
+  "error_medio": 0.015265986901123277,
+  "error_max": 0.028674186733997593,
+  "en_limite": []
+ },
+ "hormigon_liso": {
+  "parametros": {
+   "sigma": 64083221.744871244,
+   "phi": 0.03900586496476947
+  },
+  "error_medio": 0.0062257603282455665,
+  "error_max": 0.009151574224968064,
+  "en_limite": []
+ },
+ "hormigon_rugoso": {
+  "parametros": {
+   "sigma": 46602385.24030745,
+   "phi": 0.17838014857956008
+  },
+  "error_medio": 0.0071576158757122215,
+  "error_max": 0.012011063133709966,
+  "en_limite": []
+ },
+ "bloque_hormigon_visto": {
+  "parametros": {
+   "d": 0.01720991263422922,
+   "sigma": 1778640.0492172095
+  },
+  "error_medio": 0.13738881456918803,
+  "error_max": 0.25581647465445356,
+  "en_limite": []
+ },
+ "bloque_hormigon_pintado": {
+  "parametros": {
+   "sigma": 39879198.79875759,
+   "phi": 0.51049988532607
+  },
+  "error_medio": 0.02641046605770325,
+  "error_max": 0.07597375373178258,
+  "en_limite": []
+ },
+ "ladrillo_visto": {
+  "parametros": {
+   "sigma": 47423304.7486743,
+   "phi": 0.22439045593758636
+  },
+  "error_medio": 0.006276331137659314,
+  "error_max": 0.018340644108338383,
+  "en_limite": []
+ },
+ "ladrillo_pintado": {
+  "parametros": {
+   "sigma": 59520457.68166118,
+   "phi": 0.05246743198596277
+  },
+  "error_medio": 0.005481966981186998,
+  "error_max": 0.008936108036129566,
+  "en_limite": []
+ },
+ "enlucido_yeso_liso": {
+  "parametros": {
+   "sigma": 37553873.93228196,
+   "phi": 0.08689404269979811
+  },
+  "error_medio": 0.004103627752138126,
+  "error_max": 0.010623014138345365,
+  "en_limite": []
+ },
+ "enlucido_rugoso": {
+  "parametros": {
+   "sigma": 51817857.06635267,
+   "phi": 0.12931336130519971
+  },
+  "error_medio": 0.015958302693890054,
+  "error_max": 0.02487416461199904,
+  "en_limite": []
+ },
+ "marmol_baldosa": {
+  "parametros": {
+   "sigma": 50496791.777137786,
+   "phi": 0.023666178101980993
+  },
+  "error_medio": 0.005555514514465451,
+  "error_max": 0.009741591740780948,
+  "en_limite": []
+ },
+ "linoleo_vinilo": {
+  "parametros": {
+   "sigma": 73520811.04356983,
+   "phi": 0.09296037449093751
+  },
+  "error_medio": 0.013528568168965959,
+  "error_max": 0.020228885555084127,
+  "en_limite": []
+ },
+ "parquet_pegado": {
+  "parametros": {
+   "sigma": 37363866.375545666,
+   "phi": 0.28760883373264584
+  },
+  "error_medio": 0.018917318777730518,
+  "error_max": 0.033808505285105775,
+  "en_limite": []
+ },
+ "agua_hielo": {
+  "parametros": {
+   "sigma": 52533611.69745957,
+   "phi": 0.03271497944530189
+  },
+  "error_medio": 0.0046667983243991506,
+  "error_max": 0.007496185493972767,
+  "en_limite": []
+ },
+ "placa_yeso_tabique": {
+  "parametros": {
+   "r": 4206.038116561673,
+   "sigma_s": 33915916.46074152,
+   "phi_s": 0.24072753839128877
+  },
+  "error_medio": 0.005935873015433309,
+  "error_max": 0.011638935930600836,
+  "en_limite": []
+ },
+ "contrachapado_rastreles": {
+  "parametros": {
+   "r": 9004.775550717006,
+   "sigma_s": 20452869.8515992,
+   "phi_s": 0.32801604553660535
+  },
+  "error_medio": 0.013918465014345125,
+  "error_max": 0.04703380358596966,
+  "en_limite": []
+ },
+ "suelo_madera_rastreles": {
+  "parametros": {
+   "r": 18894.07397890431,
+   "s": 6529662.556207985,
+   "sigma_s": 27721546.744654972,
+   "phi_s": 0.18299885133406923
+  },
+  "error_medio": 0.012331321496344569,
+  "error_max": 0.03391940554621013,
+  "en_limite": []
+ },
+ "vidrio_ventana_4mm": {
+  "parametros": {
+   "r": 3435.9693260658723,
+   "s": 9444150.887057602,
+   "sigma_s": 26352679.34427312,
+   "phi_s": 0.36933340951343396
+  },
+  "error_medio": 0.06450035231109348,
+  "error_max": 0.11235949828983731,
+  "en_limite": []
+ },
+ "vidrio_grueso_6mm": {
+  "parametros": {
+   "r": 7371.385489455337,
+   "s": 3083607.778772433,
+   "sigma_s": 65251766.048914775,
+   "phi_s": 0.047819602840449886
+  },
+  "error_medio": 0.007258491606307521,
+  "error_max": 0.01601499527477091,
+  "en_limite": []
+ },
+ "doble_acristalamiento": {
+  "parametros": {
+   "r": 166.54304070701048,
+   "s": 4098108.7007090077,
+   "sigma_s": 7570797.35742753,
+   "phi_s": 0.0146787029971377
+  },
+  "error_medio": 0.011589722633677886,
+  "error_max": 0.022577694052942812,
+  "en_limite": []
+ },
+ "butacas_tapizadas_ocupadas": {
+  "parametros": {
+   "d": 0.13268692165716606,
+   "sigma": 22497.931993106446
+  },
+  "error_medio": 0.037428840870642445,
+  "error_max": 0.09891458391760355,
+  "en_limite": []
+ },
+ "butacas_tapizadas_vacias": {
+  "parametros": {
+   "d": 0.10019198021184332,
+   "sigma": 44726.2384347299
+  },
+  "error_medio": 0.06695289453115962,
+  "error_max": 0.2349764678290016,
+  "en_limite": []
+ },
+ "butacas_madera_vacias": {
+  "parametros": {
+   "d": 0.056176490854818344,
+   "sigma": 124.33648661638868
+  },
+  "error_medio": 0.03882013000379274,
+  "error_max": 0.0887824508683761,
+  "en_limite": []
+ },
+ "bancos_madera_ocupados": {
+  "parametros": {
+   "d": 0.15554882569102677,
+   "sigma": 43265.90581404227
+  },
+  "error_medio": 0.030610980897740798,
+  "error_max": 0.07589888304135173,
+  "en_limite": []
+ }
+}
